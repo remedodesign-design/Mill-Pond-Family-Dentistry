@@ -471,8 +471,9 @@ a.team-member_item:focus-visible { outline-color: var(--base-color-brand--deep);
 /* E1: the agency credit is a link, so it needs more than colour to show it */
 .footer_bottom span > .footer_link { text-decoration: underline; text-underline-offset: 0.2em; }
 /* A1: skip link, visible on keyboard focus */
-.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 1000; padding: 0.75rem 1.25rem; border-radius: var(--radius--small); background-color: var(--base-color-brand--navy, #263e50); color: var(--base-color-neutral--white); font-weight: 600; text-decoration: none; }
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 1000; padding: 0.75rem 1.25rem; border-radius: var(--radius--small); background-color: var(--base-color-brand--navy); color: var(--base-color-neutral--white); font-weight: 600; text-decoration: none; }
 .skip-link:focus { top: 1rem; outline-color: var(--base-color-brand--pond); }
+.skip-link:hover, .skip-link:focus { color: var(--base-color-neutral--white); text-decoration: underline; }
 /* E2: pause control for the looping trust strip */
 .section_home-trust { position: relative; }
 .home-trust_pause { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); z-index: 1; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--base-color-brand--pond); border-radius: 50%; background-color: var(--base-color-neutral--white); color: var(--base-color-brand--deep-dark); cursor: pointer; }
