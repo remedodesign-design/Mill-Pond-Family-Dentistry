@@ -27,6 +27,7 @@
     if (!btn) return;
     btn.addEventListener('click', () => { const open = dd.classList.toggle('is-open'); btn.setAttribute('aria-expanded', open); });
     dd.addEventListener('focusout', e => { if (!dd.contains(e.relatedTarget)) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); } });
+    dd.addEventListener('keydown', e => { if (e.key === 'Escape' && dd.classList.contains('is-open')) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); btn.focus(); } });
   });
 
   /* Mobile drawer -------------------------------------------------------- */

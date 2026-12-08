@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE_JS = 2
+SITE_JS = 3
 CORE = ["home", "about", "our-team", "services", "family-dentistry", "contact"]
 # Pages added for the beta (22 Nov 2026). They get location / contact form only where they have markers.
 EXTRA = ["preventative-care-dental-check", "restorative-treatment", "dental-implants", "same-day-crowns",
