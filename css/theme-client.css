@@ -441,17 +441,15 @@ span.icon-row_link:hover svg { transform: none; }
 /* Services menu: only Dental Implants is a link, the rest are plain text */
 .navbar_dropdown-link.is-static { cursor: default; display: block; }
 .navbar_dropdown-link.is-static:hover { background-color: transparent; color: var(--text-color--text-primary); }
-.navbar_dropdown-list a.navbar_dropdown-link[href="/dental-implants"] { color: var(--text-color--text-brand); font-weight: 600; }
 .navbar_drawer-sub span { padding: 0.5rem 0; color: var(--text-color--text-primary); font-size: 1.0625rem; }
-.navbar_drawer-sub a[href="/dental-implants"] { color: var(--text-color--text-brand); font-weight: 600; }
 
-/* Services mega dropdown: all service pages, 3 columns (8 Dec 2026) */
-.navbar_dropdown-list.is-wide { flex-direction: row; gap: 0.5rem; min-width: 0; width: max-content; left: 50%; transform: translate(-50%, -0.25rem); }
+/* Services mega dropdown: two columns plus a full-width "View all services" row (8 Dec 2026) */
+.navbar_dropdown-list.is-wide { display: grid; grid-template-columns: repeat(2, auto); column-gap: 0.5rem; min-width: 0; width: max-content; left: 50%; transform: translate(-50%, -0.25rem); }
 .navbar_dropdown:hover .navbar_dropdown-list.is-wide,
 .navbar_dropdown:focus-within .navbar_dropdown-list.is-wide,
 .navbar_dropdown.is-open .navbar_dropdown-list.is-wide { transform: translate(-50%, 0); }
 .navbar_dropdown-col { display: flex; flex-direction: column; min-width: 13.5rem; }
-.navbar_dropdown-link.is-all { font-weight: 600; color: var(--text-color--text-brand); }
+.navbar_dropdown-link.is-all { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; padding-top: 0.875rem; padding-bottom: 0.875rem; border-top: 1px solid var(--border-color--border-primary); font-weight: 600; color: var(--text-color--text-brand); }
 
 /* Buttons placed inside rich text keep button colours (rich-text link hover made the label unreadable) */
 .text-rich-text a.button, .text-rich-text a.button:hover { color: var(--text-color--text-alternate); text-decoration: none; }
