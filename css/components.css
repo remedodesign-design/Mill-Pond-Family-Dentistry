@@ -199,7 +199,6 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--navbar-height) + 
 }
 .navbar_dropdown-list::before { content: ""; position: absolute; left: 0; right: 0; top: -0.875rem; height: 0.875rem; }
 .navbar_dropdown:hover .navbar_dropdown-list,
-.navbar_dropdown:focus-within .navbar_dropdown-list,
 .navbar_dropdown.is-open .navbar_dropdown-list { opacity: 1; visibility: visible; transform: none; }
 .navbar_dropdown:hover .navbar_dropdown-toggle svg,
 .navbar_dropdown.is-open .navbar_dropdown-toggle svg { transform: rotate(180deg); }

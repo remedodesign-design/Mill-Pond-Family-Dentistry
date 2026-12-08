@@ -28,6 +28,21 @@
     btn.addEventListener('click', () => { const open = dd.classList.toggle('is-open'); btn.setAttribute('aria-expanded', open); });
     dd.addEventListener('focusout', e => { if (!dd.contains(e.relatedTarget)) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); } });
     dd.addEventListener('keydown', e => { if (e.key === 'Escape' && dd.classList.contains('is-open')) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); btn.focus(); } });
+    dd.addEventListener('mouseleave', () => dd.classList.remove('is-dismissed'));
+  });
+  // Escape also hides a menu opened by hovering (WCAG 1.4.13); it stays hidden until the pointer leaves
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    $$('.navbar_dropdown').forEach(dd => { if (dd.matches(':hover')) dd.classList.add('is-dismissed'); });
+  });
+
+  /* Home trust strip: pause / play the looping marquee (WCAG 2.2.2) ------ */
+  $$('[data-marquee-toggle]').forEach(b => {
+    const strip = $('.home-trust_marquee', b.closest('section'));
+    b.addEventListener('click', () => {
+      const paused = strip.classList.toggle('is-paused');
+      b.setAttribute('aria-pressed', paused);
+    });
   });
 
   /* Mobile drawer -------------------------------------------------------- */

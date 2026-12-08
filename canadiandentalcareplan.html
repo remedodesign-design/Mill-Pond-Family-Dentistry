@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=3">
-<link rel="stylesheet" href="/css/theme-client.css?v=21">
-<link rel="stylesheet" href="/css/pages.css?v=4">
+<link rel="stylesheet" href="/css/components.css?v=4">
+<link rel="stylesheet" href="/css/theme-client.css?v=22">
+<link rel="stylesheet" href="/css/pages.css?v=5">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -67,6 +67,7 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,7 +105,7 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list is-wide" id="dd-services">
                 <div class="navbar_dropdown-col">
                   <span class="navbar_dropdown-group">Featured</span>
@@ -127,7 +128,7 @@
                   <span class="navbar_dropdown-group">Cosmetic</span>
                   <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
                 </div>
-                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -136,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -144,13 +145,13 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
@@ -159,8 +160,8 @@
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -180,8 +181,8 @@
               <h1 class="heading-style-h1">Canadian Dental Care Plan (CDCP)</h1>
               <p class="text-size-large text-style-muted">We accept the Canadian Dental Care Plan, which helps eligible Canadians pay for part of their dental care. Government plans like the CDCP are billed directly.</p>
               <div class="button-group is-center">
-                <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
               </div>
             </div>
           </div>
@@ -202,14 +203,14 @@
                 <p>At Mill Pond Dental Care, we accept the Canadian Dental Care Plan and welcome eligible patients looking to access dental care in Dorchester, ON. Our team can help you understand your coverage and the dental services available under the program.</p>
               </div>
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-check"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-check"/></svg></span>
                 <h2 class="heading-style-h3">Who Is Eligible for the CDCP?</h2>
                 <p>You may qualify for the Canadian Dental Care Plan if you meet all the following requirements:</p>
                 <ul class="new-patients_checklist" role="list">
-                  <li><svg class="icon-embed-xsmall"><use href="#i-check"/></svg><span><strong>Canadian Residency:</strong> You must be a Canadian resident for tax purposes.</span></li>
-                  <li><svg class="icon-embed-xsmall"><use href="#i-check"/></svg><span><strong>Tax Filing:</strong> You must have filed your previous year's tax return.</span></li>
-                  <li><svg class="icon-embed-xsmall"><use href="#i-check"/></svg><span><strong>Household Income:</strong> Your adjusted family net income must be below $90,000.</span></li>
-                  <li><svg class="icon-embed-xsmall"><use href="#i-check"/></svg><span><strong>No Private Dental Insurance:</strong> You must not have access to private dental insurance through an employer, pension plan, or another source.</span></li>
+                  <li><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Canadian Residency:</strong> You must be a Canadian resident for tax purposes.</span></li>
+                  <li><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Tax Filing:</strong> You must have filed your previous year's tax return.</span></li>
+                  <li><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Household Income:</strong> Your adjusted family net income must be below $90,000.</span></li>
+                  <li><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-check"/></svg><span><strong>No Private Dental Insurance:</strong> You must not have access to private dental insurance through an employer, pension plan, or another source.</span></li>
                 </ul>
                 <p class="text-size-small text-style-muted">Meeting these requirements is essential to qualify for the program.</p>
               </div>
@@ -233,7 +234,7 @@
             <div class="spacer-large"></div>
             <div class="cdcp-cover_grid">
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-tooth-shield"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-tooth-shield"/></svg></span>
                 <h3 class="heading-style-h4">1. Preventive Dental Care</h3>
                 <ul class="page-body_list">
                   <li>Dental examinations and check-ups</li>
@@ -243,7 +244,7 @@
                 </ul>
               </div>
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-root"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-root"/></svg></span>
                 <h3 class="heading-style-h4">2. Restorative Dental Treatments</h3>
                 <ul class="page-body_list">
                   <li>Dental fillings</li>
@@ -252,7 +253,7 @@
                 </ul>
               </div>
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-crown"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-crown"/></svg></span>
                 <h3 class="heading-style-h4">3. Major Dental Services</h3>
                 <ul class="page-body_list">
                   <li>Dental crowns</li>
@@ -261,7 +262,7 @@
                 </ul>
               </div>
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-tooth"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-tooth"/></svg></span>
                 <h3 class="heading-style-h4">4. Oral Surgery</h3>
                 <ul class="page-body_list">
                   <li>Eligible tooth extractions</li>
@@ -283,7 +284,7 @@
           <div class="padding-section-large">
             <div class="new-patients_split">
               <div class="page-body_card reveal">
-                <span class="icon-box_component is-round"><svg class="icon-embed-small"><use href="#i-receipt"/></svg></span>
+                <span class="icon-box_component is-round"><svg class="icon-embed-small" aria-hidden="true"><use href="#i-receipt"/></svg></span>
                 <h2 class="heading-style-h3">How Much Does the CDCP Cover?</h2>
                 <p>The amount covered by the Canadian Dental Care Plan depends on your adjusted family net income.</p>
                 <table class="page-hours_table cdcp_table">
@@ -346,8 +347,8 @@
             </ol>
             <div class="spacer-large"></div>
             <div class="button-group is-center">
-              <a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html" class="button is-icon" target="_blank" rel="noopener">Check Your Eligibility<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
-              <a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/apply.html" class="button is-secondary is-icon" target="_blank" rel="noopener">Apply for CDCP<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html" class="button is-icon" target="_blank" rel="noopener">Check Your Eligibility<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/apply.html" class="button is-secondary is-icon" target="_blank" rel="noopener">Apply for CDCP<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
           </div>
         </div>
@@ -365,15 +366,15 @@
                 <p>Looking for a dental clinic that accepts the Canadian Dental Care Plan in Dorchester, ON?</p>
                 <p>Mill Pond Dental Care welcomes eligible CDCP members. Contact our team to learn more about using your benefits and scheduling your dental appointment.</p>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
                 </div>
               </div>
               <div class="page-body_card reveal">
                 <h3 class="heading-style-h4">Mill Pond Dental Care</h3>
                 <ul class="info-list_component">
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span><strong>Address:</strong> 4085 Hamilton Rd, Dorchester, ON N0L 1G2</span></li>
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span><strong>Address:</strong> 4085 Hamilton Rd, Dorchester, ON N0L 1G2</span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
                 </ul>
               </div>
             </div>
@@ -407,7 +408,7 @@
                   <p class="location_holiday">Hours may change around statutory holidays.</p>
                 </div>
                 <div>
-                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-pin"/></svg>Get directions</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
                 </div>
               </div>
               <div class="location_map reveal">
@@ -440,7 +441,7 @@
                 <div class="contact-form_card is-mist">
                   <h3 class="heading-style-h5">Already a patient?</h3>
                   <p class="text-style-muted">Online booking is only for existing patients booking an emergency or a routine hygiene visit. For anything else, use this form or call <a href="tel:+15192683351">519-268-3351</a>.</p>
-                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
               <div class="contact-form_form-card reveal">
@@ -522,8 +523,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -542,8 +543,8 @@
               <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
@@ -588,8 +589,8 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
@@ -599,6 +600,6 @@
 <script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-665d12a6-be28-4d23-929b-57d8323ce623"></div>
 
-<script src="/js/site.js?v=3" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>

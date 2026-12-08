@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=3">
-<link rel="stylesheet" href="/css/theme-client.css?v=21">
+<link rel="stylesheet" href="/css/components.css?v=4">
+<link rel="stylesheet" href="/css/theme-client.css?v=22">
 <link rel="stylesheet" href="/css/pages.css?v=3">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
@@ -67,6 +67,7 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,7 +105,7 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list is-wide" id="dd-services">
                 <div class="navbar_dropdown-col">
                   <span class="navbar_dropdown-group">Featured</span>
@@ -127,7 +128,7 @@
                   <span class="navbar_dropdown-group">Cosmetic</span>
                   <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
                 </div>
-                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -136,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -144,13 +145,13 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
@@ -159,8 +160,8 @@
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -226,8 +227,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -246,8 +247,8 @@
               <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
@@ -292,8 +293,8 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
@@ -303,6 +304,6 @@
 <script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-665d12a6-be28-4d23-929b-57d8323ce623"></div>
 
-<script src="/js/site.js?v=3" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>

@@ -14,6 +14,7 @@ header/footer/insurance/location/contact form are filled in by sync-shared.py.
 Existing pages keep their hero image and quick facts (client-confirmed).
 """
 import html
+import json
 import re
 from pathlib import Path
 
@@ -72,8 +73,8 @@ BODY_NOTE = {"gum-care": "<strong>How gum care works at Mill Pond:</strong> your
 
 # Pages where a visitor is likely in pain: calling is the main action, the request form comes second (design review, 8 Dec 2026)
 CALL_FIRST = {"emergencies"}
-REQ_BTN = '<a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>'
-CALL_BTN = '<a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>'
+REQ_BTN = '<a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>'
+CALL_BTN = '<a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>'
 
 
 def call_first(page):
@@ -270,7 +271,7 @@ def contact_list(lines):
         if t == "Mill Pond Dental Care":
             continue
         icon = "i-phone" if "Phone" in t else "i-mail" if "Email" in t else "i-pin"
-        out.append(f'<li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#{icon}"/></svg><span>{inline(l)}</span></li>')
+        out.append(f'<li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#{icon}"/></svg><span>{inline(l)}</span></li>')
     return out
 
 
@@ -278,6 +279,20 @@ def contact_list(lines):
 SHELL = (ROOT / "family-dentistry.html").read_text(encoding="utf-8")
 HEAD, _rest = SHELL.split('  <main class="main-wrapper" id="top">', 1)
 FOOT = "  </main>" + _rest.split("  </main>", 1)[1]
+# Drop any FAQPage schema carried over from the shell; each page gets its own, built from its visible FAQs
+FOOT = re.sub(r'\n*<!-- FAQPage schema[^\n]*-->\n<script type="application/ld\+json">.*?</script>\n?', "\n", FOOT, flags=re.S)
+
+
+def faq_schema(items):
+    def text(blocks):
+        out = []
+        for kind, data in blocks:
+            out.extend(data if isinstance(data, list) else [data])
+        return plain(" ".join(str(x) for x in out))
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": text(a)}} for q, a in items]}
+    return ('<!-- FAQPage schema: built from this page\'s visible FAQs. In Webflow, generate it from the same FAQ items -->\n'
+            '<script type="application/ld+json">\n' + json.dumps(data, indent=2, ensure_ascii=False) + "\n</script>\n")
 INFO = {p[0]: p for p in PAGES}
 
 
@@ -289,10 +304,10 @@ def card(slug):
     return f'''              <a href="{url(slug)}" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/{img}" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#{icon}"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#{icon}"/></svg></span>
                   <h3 class="heading-style-h4">{html.escape(name)}</h3>
                   <p class="service-card_description">{html.escape(desc)}</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>'''
 
@@ -366,11 +381,11 @@ def build(slug, doc, name, icon, img, alt, desc, related):
     side_note = SIDEBAR_NOTE.get(slug)
     side_note_html = f'\n                  <p class="text-size-small"><strong>Who does what:</strong> {html.escape(side_note)}</p>' if side_note else ""
     others = [s for s in [p[0] for p in PAGES] if s != slug]
-    other_links = "\n".join(f'                    <li><a href="{url(s)}" class="service-detail-sidebar_link">{html.escape(INFO[s][2])}<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>'
+    other_links = "\n".join(f'                    <li><a href="{url(s)}" class="service-detail-sidebar_link">{html.escape(INFO[s][2])}<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>'
                             for s in (related + [x for x in ["dental-implants", "same-day-crowns", "emergencies"] if x not in related and x != slug])[:5]
                             if s in INFO)
     if "same-day-crowns" in related or slug in ("dental-crowns-bridges", "restorative-treatment"):
-        other_links += '\n                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>' if "/same-day-crowns" not in other_links else ""
+        other_links += '\n                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>' if "/same-day-crowns" not in other_links else ""
 
     kept = f"<!-- kept-facts -->\n{facts}<!-- /kept-facts -->\n" if facts else ""
 
@@ -393,8 +408,8 @@ def build(slug, doc, name, icon, img, alt, desc, related):
 {tagline(title or name, h1, 16)}                <h1 class="heading-style-h1">{inline(h1)}</h1>
                 {"".join(f'<p class="text-size-large text-style-muted max-width-medium">{inline(l)}</p>' for l in lead[1])}
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-hero_image-wrapper">
@@ -420,14 +435,14 @@ def build(slug, doc, name, icon, img, alt, desc, related):
                   <h2 class="heading-style-h4">Request an appointment</h2>
                   <p class="text-size-small text-style-muted">New patients are always welcome. Send us a request and our team will help you arrange a time.</p>{side_note_html}
                   <div class="service-detail-sidebar_buttons">
-                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                   </div>
                   <ul class="info-list_component service-detail-sidebar_info">
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
                   </ul>
-                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall"><use href="#i-check"/></svg></span>CDCP accepted</div>
+                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-check"/></svg></span>CDCP accepted</div>
                 </div>
                 <nav class="service-detail-sidebar_card is-secondary" aria-label="Other services">
                   <h2 class="heading-style-h6 text-style-allcaps text-style-muted">Other services</h2>
@@ -501,7 +516,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
         dets = []
         for n, (q, a) in enumerate(items):
             dets.append(f'''              <details class="faq_item"{" open" if n == 0 else ""}>
-                <summary class="faq_question">{inline(q)}<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">{inline(q)}<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer">{"".join(render_blocks(a))}</div>
               </details>''')
         parts.append(f'''    <!-- 05 FAQs ============================================================= -->
@@ -536,8 +551,8 @@ def build(slug, doc, name, icon, img, alt, desc, related):
 {indent(render_blocks(copy), 18)}
                 </div>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-closing_card">
@@ -561,7 +576,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
               <div class="section-header_component">
                 <h2 class="heading-style-h2">Related services</h2>
               </div>
-              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="spacer-large"></div>
             <div class="service-card_list">
@@ -577,6 +592,8 @@ def build(slug, doc, name, icon, img, alt, desc, related):
 <!-- /shared:contact-form -->
 ''')
     page = head + "\n".join(parts) + "\n" + FOOT
+    if faq and faq_items(faq[1]):
+        page = page.replace("</body>", faq_schema(faq_items(faq[1])) + "</body>", 1)
     if slug in CALL_FIRST:
         page = call_first(page)
     (ROOT / f"{file}.html").write_text(page, encoding="utf-8", newline="\n")

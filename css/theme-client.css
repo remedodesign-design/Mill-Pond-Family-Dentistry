@@ -446,7 +446,6 @@ span.icon-row_link:hover svg { transform: none; }
 /* Services mega dropdown: two columns plus a full-width "View all services" row (8 Dec 2026) */
 .navbar_dropdown-list.is-wide { display: grid; grid-template-columns: repeat(2, auto); column-gap: 0.5rem; min-width: 0; width: max-content; left: 50%; transform: translate(-50%, -0.25rem); }
 .navbar_dropdown:hover .navbar_dropdown-list.is-wide,
-.navbar_dropdown:focus-within .navbar_dropdown-list.is-wide,
 .navbar_dropdown.is-open .navbar_dropdown-list.is-wide { transform: translate(-50%, 0); }
 .navbar_dropdown-col { display: flex; flex-direction: column; min-width: 13.5rem; }
 .navbar_dropdown-link.is-all { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; padding-top: 0.875rem; padding-bottom: 0.875rem; border-top: 1px solid var(--border-color--border-primary); font-weight: 600; color: var(--text-color--text-brand); }
@@ -455,3 +454,33 @@ span.icon-row_link:hover svg { transform: none; }
 .text-rich-text a.button, .text-rich-text a.button:hover { color: var(--text-color--text-alternate); text-decoration: none; }
 .text-rich-text a.button.is-secondary { color: var(--base-color-brand--deep); }
 .text-rich-text a.button.is-secondary:hover { color: var(--text-color--text-alternate); }
+
+/* ===== Accessibility fixes (WCAG audit, 8 Dec 2026) ===================== */
+/* Escape closes a menu opened by hover too; it stays shut until the pointer leaves */
+.navbar_dropdown.is-dismissed:hover .navbar_dropdown-list { opacity: 0; visibility: hidden; }
+/* C1–C6: Dental Blue text on Light Blue is 4.2:1, so use the darker blue there (5.8:1) */
+.contact-form_card.is-mist, .location_card, .section_home-trust, .navbar_dropdown-list {
+  --text-color--text-brand: var(--base-color-brand--deep-dark);
+  --link-color--link-primary: var(--base-color-brand--deep-dark);
+}
+/* C7–C10: focus rings that show on every surface */
+.footer_component :focus-visible, .background-color-alternate :focus-visible { outline-color: var(--base-color-brand--pond); }
+.home-story_visual :focus-visible, .section_insurance :focus-visible, .coverage_component :focus-visible, .button.is-alternate:focus-visible { outline-color: var(--base-color-neutral--white); }
+.form_input:focus { outline-color: var(--base-color-brand--deep); }
+a.team-member_item:focus-visible { outline-color: var(--base-color-brand--deep); }
+/* E1: the agency credit is a link, so it needs more than colour to show it */
+.footer_bottom span > .footer_link { text-decoration: underline; text-underline-offset: 0.2em; }
+/* A1: skip link, visible on keyboard focus */
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 1000; padding: 0.75rem 1.25rem; border-radius: var(--radius--small); background-color: var(--base-color-brand--navy, #263e50); color: var(--base-color-neutral--white); font-weight: 600; text-decoration: none; }
+.skip-link:focus { top: 1rem; outline-color: var(--base-color-brand--pond); }
+/* E2: pause control for the looping trust strip */
+.section_home-trust { position: relative; }
+.home-trust_pause { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); z-index: 1; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--base-color-brand--pond); border-radius: 50%; background-color: var(--base-color-neutral--white); color: var(--base-color-brand--deep-dark); cursor: pointer; }
+.home-trust_pause:hover { border-color: var(--base-color-brand--deep); }
+.home-trust_pause-icon { display: flex; gap: 0.25rem; }
+.home-trust_pause-icon::before, .home-trust_pause-icon::after { content: ""; width: 0.25rem; height: 0.875rem; border-radius: 1px; background-color: currentColor; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon { gap: 0; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon::before { width: 0; height: 0; border-radius: 0; background: none; border-style: solid; border-width: 0.4375rem 0 0.4375rem 0.75rem; border-color: transparent transparent transparent currentColor; margin-left: 0.1875rem; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon::after { display: none; }
+.home-trust_marquee.is-paused .home-trust_group { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .home-trust_pause { display: none; } }

@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=3">
+<link rel="stylesheet" href="/css/components.css?v=4">
 <link rel="stylesheet" href="/css/services.css">
-<link rel="stylesheet" href="/css/theme-client.css?v=21">
+<link rel="stylesheet" href="/css/theme-client.css?v=22">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -67,6 +67,7 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,7 +105,7 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list is-wide" id="dd-services">
                 <div class="navbar_dropdown-col">
                   <span class="navbar_dropdown-group">Featured</span>
@@ -127,7 +128,7 @@
                   <span class="navbar_dropdown-group">Cosmetic</span>
                   <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
                 </div>
-                <a href="/services" class="navbar_dropdown-link is-all w--current" aria-current="page">View all services <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                <a href="/services" class="navbar_dropdown-link is-all w--current" aria-current="page">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -136,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -144,13 +145,13 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services" class="w--current" aria-current="page">View all services</a>
         </div>
@@ -159,8 +160,8 @@
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -212,37 +213,37 @@
               <a href="/dental-implants" class="service-card_component services-featured_card reveal">
                 <div class="image-slot_component"><img src="/assets/stock/service-implants.jpg" alt="Dentist explaining a dental implant" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-implant"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-implant"/></svg></span>
                   <h3 class="heading-style-h3">Dental Implants</h3>
                   <p class="service-card_description">A fixed, natural-looking replacement for one tooth or several.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/family-dentistry" class="service-card_component services-featured_card reveal">
                 <div class="image-slot_component"><img src="/assets/stock/hero-dentist-patient.jpg" alt="A dentist chatting with a smiling patient in the chair" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-child"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-child"/></svg></span>
                   <h3 class="heading-style-h3">Family Dentistry</h3>
                   <p class="service-card_description">Check-ups, cleanings and fillings for kids, adults and seniors.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/same-day-crowns" class="service-card_component services-featured_card reveal">
                 <div class="image-slot_component"><img src="/assets/stock/treatment-room.jpg" alt="A modern dental treatment room" class="image-cover" loading="lazy"><!-- STOCK: replace with a photo of the CEREC unit or a crown being fitted --></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-crown"/></svg></span>
                   <h3 class="heading-style-h3">Same-Day CEREC Crowns</h3>
                   <p class="service-card_description">A custom crown designed, made and fitted in one visit, with no temporary crown.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/emergencies" class="service-card_component services-featured_card reveal">
                 <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="A patient being looked after in the dental chair" class="image-cover" loading="lazy"><!-- WIX STOCK: replace before launch --></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth-shield"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth-shield"/></svg></span>
                   <h3 class="heading-style-h3">Emergency Dentistry</h3>
                   <p class="service-card_description">Toothache or a broken tooth? Call us and we’ll see you as soon as we can.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
             </div>
@@ -265,22 +266,22 @@
               </div>
               <div class="services-group_list">
                 <a href="/family-dentistry" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-family"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-family"/></svg></span>
                   <h4 class="heading-style-h5">Family Dentistry</h4>
                   <p class="services-item_text">Dental care for children, teens, adults and seniors in one practice.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/preventative-care-dental-check" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-mirror"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-mirror"/></svg></span>
                   <h4 class="heading-style-h5">Check-ups &amp; Preventive Care</h4>
                   <p class="services-item_text">Exams, professional cleanings and oral cancer screening.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/gum-care" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-gum"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-gum"/></svg></span>
                   <h4 class="heading-style-h5">Gum Care</h4>
                   <p class="services-item_text">Gum assessments and cleanings, with referral to a specialist when needed.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
             </div>
@@ -292,46 +293,46 @@
               </div>
               <div class="services-group_list">
                 <a href="/restorative-treatment" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-tooth"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth"/></svg></span>
                   <h4 class="heading-style-h5">Restorative Dentistry</h4>
                   <p class="services-item_text">Fillings, crowns, bridges and dentures to repair teeth.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/dental-crowns-bridges" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-crown"/></svg></span>
                   <h4 class="heading-style-h5">Dental Crowns &amp; Bridges</h4>
                   <p class="services-item_text">Crowns protect damaged teeth; bridges replace missing ones.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/same-day-crowns" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-crown"/></svg></span>
                   <h4 class="heading-style-h5">Same-Day CEREC Crowns</h4>
                   <p class="services-item_text">A custom crown designed, made and fitted in one visit.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/dental-implants" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-implant"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-implant"/></svg></span>
                   <h4 class="heading-style-h5">Dental Implants</h4>
                   <p class="services-item_text">A fixed replacement for one or more missing teeth.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/dentures" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-denture"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-denture"/></svg></span>
                   <h4 class="heading-style-h5">Dentures</h4>
                   <p class="services-item_text">Complete, partial, immediate and implant-supported dentures.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/root-canal-therapy" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-root"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-root"/></svg></span>
                   <h4 class="heading-style-h5">Root Canal Therapy</h4>
                   <p class="services-item_text">Assessment here, with referral to a root canal specialist.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/prosthetics-and-appliances" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-moon"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-moon"/></svg></span>
                   <h4 class="heading-style-h5">Dental Appliances &amp; Guards</h4>
                   <p class="services-item_text">Night guards, sports mouthguards and other custom appliances.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
             </div>
@@ -343,16 +344,16 @@
               </div>
               <div class="services-group_list">
                 <a href="/teeth-whitening" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-tooth-sparkle"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth-sparkle"/></svg></span>
                   <h4 class="heading-style-h5">Teeth Whitening</h4>
                   <p class="services-item_text">Professional whitening with custom trays.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/laser-treatment" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-sparkle"/></svg></span>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
                   <h4 class="heading-style-h5">Laser Treatment</h4>
                   <p class="services-item_text">Targeted laser care for selected gum and tooth procedures.</p>
-                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
             </div>
@@ -390,8 +391,8 @@
                 <p class="text-size-medium text-style-muted">Tell us what’s bothering you and we’ll point you to the right appointment. Nothing starts until you understand your options and costs.</p>
               </div>
               <div class="button-group services-help_buttons">
-                <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call us</a>
+                <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call us</a>
               </div>
             </div>
           </div>
@@ -410,21 +411,21 @@
               <div class="insurance_content reveal">
                 <h2 class="heading-style-h2">Coverage made simple</h2>
                 <p class="text-size-medium insurance_text">We accept the Canadian Dental Care Plan and work with most insurance companies. We don’t bill insurers directly, except for government plans, but we send your claims and estimates electronically on your behalf. After your exam you’ll get a written estimate before any work begins.</p>
-                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></div>
+                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
               </div>
               <ul class="insurance_list">
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-shield"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-shield"/></svg>
                   <h3>CDCP accepted</h3>
                   <p>Government plans, including the Canadian Dental Care Plan, are billed directly.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-receipt"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-receipt"/></svg>
                   <h3>Electronic claims</h3>
                   <p>We submit claims and estimates electronically to most insurance companies for you.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-card"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-card"/></svg>
                   <h3>Payment options</h3>
                   <p>Debit, credit and cash. Ask us about larger treatments.</p>
                 </li>
@@ -461,7 +462,7 @@
                   <p class="location_holiday">Hours may change around statutory holidays.</p>
                 </div>
                 <div>
-                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-pin"/></svg>Get directions</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
                 </div>
               </div>
               <div class="location_map reveal">
@@ -494,7 +495,7 @@
                 <div class="contact-form_card is-mist">
                   <h3 class="heading-style-h5">Already a patient?</h3>
                   <p class="text-style-muted">Online booking is only for existing patients booking an emergency or a routine hygiene visit. For anything else, use this form or call <a href="tel:+15192683351">519-268-3351</a>.</p>
-                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
               <div class="contact-form_form-card reveal">
@@ -576,8 +577,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -596,8 +597,8 @@
               <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
@@ -642,13 +643,13 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
 </div>
 
-<script src="/js/site.js?v=3" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>

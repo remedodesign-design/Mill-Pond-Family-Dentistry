@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=3">
+<link rel="stylesheet" href="/css/components.css?v=4">
 <link rel="stylesheet" href="/css/service-detail.css?v=5">
-<link rel="stylesheet" href="/css/theme-client.css?v=21">
+<link rel="stylesheet" href="/css/theme-client.css?v=22">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -67,6 +67,7 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,7 +105,7 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list is-wide" id="dd-services">
                 <div class="navbar_dropdown-col">
                   <span class="navbar_dropdown-group">Featured</span>
@@ -127,7 +128,7 @@
                   <span class="navbar_dropdown-group">Cosmetic</span>
                   <a href="/teeth-whitening" class="navbar_dropdown-link w--current" aria-current="page">Teeth Whitening</a>
                 </div>
-                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -136,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -144,13 +145,13 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening" class="w--current" aria-current="page">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
@@ -159,8 +160,8 @@
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -187,8 +188,8 @@
                 <h1 class="heading-style-h1">Professional Teeth Whitening in Dorchester, ON</h1>
                 <p class="text-size-large text-style-muted max-width-medium">A brighter smile can make a difference in how you feel about your appearance. However, everyday habits, certain foods and drinks, and natural changes over time can gradually affect the colour of your teeth. Coffee, tea, red wine and other deeply coloured beverages may leave behind surface stains, while some types of discolouration develop within the tooth itself.</p><p class="text-size-large text-style-muted max-width-medium">If you have noticed that your teeth look duller than they used to, professional teeth whitening may be worth considering. It is a cosmetic dental treatment designed to lighten the appearance of natural teeth and reduce certain types of staining.</p>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-hero_image-wrapper">
@@ -199,15 +200,15 @@
 <!-- kept-facts -->
             <ul class="service-detail-facts_list" aria-label="Quick facts">
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-tooth-sparkle"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth-sparkle"/></svg></span>
                 <div><div class="service-detail-facts_label">Method</div><div class="service-detail-facts_value">Custom take-home whitening trays</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-check"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-check"/></svg></span>
                 <div><div class="service-detail-facts_label">Keep your trays</div><div class="service-detail-facts_value">Reuse them for touch-ups</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-shield"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-shield"/></svg></span>
                 <div><div class="service-detail-facts_label">Safety</div><div class="service-detail-facts_value">Checked by your dentist first</div></div>
               </li>
             </ul>
@@ -298,23 +299,23 @@
                   <h2 class="heading-style-h4">Request an appointment</h2>
                   <p class="text-size-small text-style-muted">New patients are always welcome. Send us a request and our team will help you arrange a time.</p>
                   <div class="service-detail-sidebar_buttons">
-                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                   </div>
                   <ul class="info-list_component service-detail-sidebar_info">
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
                   </ul>
-                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall"><use href="#i-check"/></svg></span>CDCP accepted</div>
+                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-check"/></svg></span>CDCP accepted</div>
                 </div>
                 <nav class="service-detail-sidebar_card is-secondary" aria-label="Other services">
                   <h2 class="heading-style-h6 text-style-allcaps text-style-muted">Other services</h2>
                   <ul class="service-detail-sidebar_links">
-                    <li><a href="/preventative-care-dental-check" class="service-detail-sidebar_link">Check-ups &amp; Preventive Care<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/dental-crowns-bridges" class="service-detail-sidebar_link">Dental Crowns &amp; Bridges<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/emergencies" class="service-detail-sidebar_link">Emergency Dentistry<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/preventative-care-dental-check" class="service-detail-sidebar_link">Check-ups &amp; Preventive Care<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/dental-crowns-bridges" class="service-detail-sidebar_link">Dental Crowns &amp; Bridges<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/emergencies" class="service-detail-sidebar_link">Emergency Dentistry<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                   </ul>
                 </nav>
               </aside>
@@ -334,21 +335,21 @@
               <div class="insurance_content reveal">
                 <h2 class="heading-style-h2">Coverage made simple</h2>
                 <p class="text-size-medium insurance_text">We accept the Canadian Dental Care Plan and work with most insurance companies. We don’t bill insurers directly, except for government plans, but we send your claims and estimates electronically on your behalf. After your exam you’ll get a written estimate before any work begins.</p>
-                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></div>
+                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
               </div>
               <ul class="insurance_list">
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-shield"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-shield"/></svg>
                   <h3>CDCP accepted</h3>
                   <p>Government plans, including the Canadian Dental Care Plan, are billed directly.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-receipt"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-receipt"/></svg>
                   <h3>Electronic claims</h3>
                   <p>We submit claims and estimates electronically to most insurance companies for you.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-card"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-card"/></svg>
                   <h3>Payment options</h3>
                   <p>Debit, credit and cash. Ask us about larger treatments.</p>
                 </li>
@@ -370,23 +371,23 @@
             <div class="spacer-large"></div>
             <div class="faq_list">
               <details class="faq_item" open>
-                <summary class="faq_question">How long does professional teeth whitening take to show results?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">How long does professional teeth whitening take to show results?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer"><p>The time required to notice a difference varies depending on the whitening product, the original tooth shade and the type of discolouration. Some patients may notice changes within the first few applications, while others need a longer treatment period. With custom teeth whitening trays, your dentist will explain how frequently to use the whitening product and how long to continue treatment. Following the recommended schedule helps you work towards your desired shade while managing the possibility of sensitivity.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Are custom teeth whitening trays better than store-bought whitening kits?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">Are custom teeth whitening trays better than store-bought whitening kits?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer"><p>Custom teeth whitening trays are made to fit your individual teeth, whereas store-bought kits generally use standard tray sizes. A personalized fit can help keep the whitening product in contact with the intended tooth surfaces and reduce unnecessary contact with the gums. Professional teeth whitening also includes dental guidance on product use and treatment suitability. The most appropriate option depends on your oral health, whitening goals and the type of staining you have.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Does teeth whitening work on crowns, veneers and fillings?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">Does teeth whitening work on crowns, veneers and fillings?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer"><p>No. Professional teeth whitening is designed to lighten natural tooth structure. It does not change the colour of existing crowns, veneers, bridges or composite fillings. If you have restorations on your front teeth, whitening may create a difference between the shade of your natural teeth and the existing dental work. Discussing this before treatment allows your dentist to explain what to expect and whether any additional cosmetic treatment may be worth considering.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Can teeth whitening cause sensitivity?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">Can teeth whitening cause sensitivity?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer"><p>Yes. Some patients experience temporary sensitivity during or after professional teeth whitening. You may notice increased sensitivity to cold drinks, hot beverages or certain foods. Gum irritation can also occur if whitening product comes into contact with soft tissues. Using custom whitening trays as directed and avoiding excessive product application can help manage these concerns. If sensitivity becomes uncomfortable or continues after treatment, contact your dentist for advice before continuing your whitening routine.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">How long do professional teeth whitening results last?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
+                <summary class="faq_question">How long do professional teeth whitening results last?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
                 <div class="text-rich-text is-small faq_answer"><p>The longevity of professional teeth whitening results varies from person to person. Your diet, oral hygiene habits, tobacco use and natural changes in tooth colour can all influence how long your smile maintains its brighter appearance. Regular brushing, flossing and dental cleanings can help manage new surface stains. If you receive custom whitening trays, you may also be able to use them for occasional touch-up whitening under your dentist’s guidance.</p></div>
               </details>
             </div>
@@ -408,16 +409,16 @@
                   <p>If you are considering professional teeth whitening in Dorchester, ON, contact Mill Pond Dental Care to arrange a consultation.</p>
                 </div>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-closing_card">
                 <h3 class="heading-style-h5">Mill Pond Dental Care</h3>
                 <ul class="info-list_component">
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester, ON N0L 1G2, Canada</span></li>
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
-                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester, ON N0L 1G2, Canada</span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
                 </ul>
               </div>
             </div>
@@ -434,35 +435,35 @@
               <div class="section-header_component">
                 <h2 class="heading-style-h2">Related services</h2>
               </div>
-              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="spacer-large"></div>
             <div class="service-card_list">
               <a href="/preventative-care-dental-check" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/why-patient-smiling.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth"/></svg></span>
                   <h3 class="heading-style-h4">Check-ups &amp; Preventive Care</h3>
                   <p class="service-card_description">Exams, professional cleanings and oral cancer screening.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/dental-crowns-bridges" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-crown"/></svg></span>
                   <h3 class="heading-style-h4">Dental Crowns &amp; Bridges</h3>
                   <p class="service-card_description">Crowns protect damaged teeth; bridges replace missing ones.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/same-day-crowns" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/treatment-room.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-crown"/></svg></span>
                   <h3 class="heading-style-h4">Same-Day CEREC Crowns</h3>
                   <p class="service-card_description">A ceramic crown designed, made and fitted in one visit.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
             </div>
@@ -495,7 +496,7 @@
                   <p class="location_holiday">Hours may change around statutory holidays.</p>
                 </div>
                 <div>
-                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-pin"/></svg>Get directions</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
                 </div>
               </div>
               <div class="location_map reveal">
@@ -527,7 +528,7 @@
                 <div class="contact-form_card is-mist">
                   <h3 class="heading-style-h5">Already a patient?</h3>
                   <p class="text-style-muted">Online booking is only for existing patients booking an emergency or a routine hygiene visit. For anything else, use this form or call <a href="tel:+15192683351">519-268-3351</a>.</p>
-                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
               <div class="contact-form_form-card reveal">
@@ -609,8 +610,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -629,8 +630,8 @@
               <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
@@ -675,30 +676,62 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
 </div>
 
-
-<!-- FAQPage schema: in Webflow, generate from the FAQs collection items linked to this service (placeholder text left out) -->
+<!-- FAQPage schema: built from this page's visible FAQs. In Webflow, generate it from the same FAQ items -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Do you see children?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We see patients of every age, from children to seniors." } },
-    { "@type": "Question", "name": "Can my whole family book at the same time?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we can book family members back to back. Call reception at 519-268-3351 and we’ll find times that work for everyone." } },
-    { "@type": "Question", "name": "Do you accept the Canadian Dental Care Plan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We accept the Canadian Dental Care Plan (CDCP), and government plans are billed directly. For private insurance, we send your claims and estimates electronically on your behalf." } },
-    { "@type": "Question", "name": "What happens at a check-up?", "acceptedAnswer": { "@type": "Answer", "text": "A full exam, any X-rays you need, a cleaning with one of our hygienists and an oral cancer screening. We’ll talk you through anything we find before planning next steps." } },
-    { "@type": "Question", "name": "What if I need a specialist?", "acceptedAnswer": { "@type": "Answer", "text": "Your dentist will explain why, then coordinate your care through our network of dental specialists, so you’re never left to figure it out alone." } },
-    { "@type": "Question", "name": "When are you open?", "acceptedAnswer": { "@type": "Answer", "text": "Monday to Thursday, 8 a.m. to 5:30 p.m. We also offer occasional Friday hygiene appointments from 8 a.m. to 1 p.m." } }
+    {
+      "@type": "Question",
+      "name": "How long does professional teeth whitening take to show results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The time required to notice a difference varies depending on the whitening product, the original tooth shade and the type of discolouration. Some patients may notice changes within the first few applications, while others need a longer treatment period. With custom teeth whitening trays, your dentist will explain how frequently to use the whitening product and how long to continue treatment. Following the recommended schedule helps you work towards your desired shade while managing the possibility of sensitivity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are custom teeth whitening trays better than store-bought whitening kits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Custom teeth whitening trays are made to fit your individual teeth, whereas store-bought kits generally use standard tray sizes. A personalized fit can help keep the whitening product in contact with the intended tooth surfaces and reduce unnecessary contact with the gums. Professional teeth whitening also includes dental guidance on product use and treatment suitability. The most appropriate option depends on your oral health, whitening goals and the type of staining you have."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does teeth whitening work on crowns, veneers and fillings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Professional teeth whitening is designed to lighten natural tooth structure. It does not change the colour of existing crowns, veneers, bridges or composite fillings. If you have restorations on your front teeth, whitening may create a difference between the shade of your natural teeth and the existing dental work. Discussing this before treatment allows your dentist to explain what to expect and whether any additional cosmetic treatment may be worth considering."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can teeth whitening cause sensitivity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Some patients experience temporary sensitivity during or after professional teeth whitening. You may notice increased sensitivity to cold drinks, hot beverages or certain foods. Gum irritation can also occur if whitening product comes into contact with soft tissues. Using custom whitening trays as directed and avoiding excessive product application can help manage these concerns. If sensitivity becomes uncomfortable or continues after treatment, contact your dentist for advice before continuing your whitening routine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do professional teeth whitening results last?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The longevity of professional teeth whitening results varies from person to person. Your diet, oral hygiene habits, tobacco use and natural changes in tooth colour can all influence how long your smile maintains its brighter appearance. Regular brushing, flossing and dental cleanings can help manage new surface stains. If you receive custom whitening trays, you may also be able to use them for occasional touch-up whitening under your dentist’s guidance."
+      }
+    }
   ]
 }
 </script>
-
-<script src="/js/site.js?v=3" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>
