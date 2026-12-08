@@ -115,3 +115,38 @@
 @media screen and (max-width: 767px) {
   .about-gallery_grid { grid-auto-rows: 10.5rem; gap: 1rem; }
 }
+
+/* 03 Approach with five cards (Dec 2026 content doc) */
+.about-approach_list.is-five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.about-approach_list.is-five > li { grid-column: span 2; }
+.about-approach_list.is-five > li:nth-child(4) { grid-column: 2 / span 2; }
+@media screen and (max-width: 991px) {
+  .about-approach_list.is-five { grid-template-columns: 1fr; }
+  .about-approach_list.is-five > li, .about-approach_list.is-five > li:nth-child(4) { grid-column: auto; }
+}
+/* 06 Meet our dental team (full bios from the content doc) */
+.about-bios_group { margin-bottom: 1.5rem; }
+.about-bios_grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.about-bios_grid.is-single { grid-template-columns: 1fr; }
+.about-bio_card {
+  display: flex; flex-direction: column; gap: 1.25rem; padding: 2rem;
+  border: 1px solid var(--border-color--border-primary); border-radius: var(--radius--medium);
+  background-color: var(--background-color--background-primary);
+}
+.about-bio_header { display: flex; align-items: center; gap: 1rem; }
+.about-bio_header h4 { margin: 0; }
+.about-bio_avatar {
+  flex: none; display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%;
+  background-color: var(--base-color-brand--pond); color: var(--base-color-neutral--white);
+  font-family: var(--font--heading); font-weight: 600;
+}
+.about-bio_name { color: inherit; text-decoration: none; }
+.about-bio_name:hover { text-decoration: underline; }
+.about-bio_role { color: var(--text-color--text-secondary); font-size: 0.9375rem; }
+.about-bio_card .text-rich-text h5 { margin-top: 1.25rem; }
+.about-bio_columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.about-bio_link { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: auto; font-family: var(--font--heading); font-weight: 600; color: var(--text-color--text-brand); text-decoration: none; }
+@media screen and (max-width: 991px) {
+  .about-bios_grid, .about-bio_columns { grid-template-columns: 1fr; }
+}
+@media screen and (max-width: 767px) { .about-bio_card { padding: 1.5rem; } }

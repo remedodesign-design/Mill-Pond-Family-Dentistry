@@ -85,3 +85,17 @@
 .new-patients_facts li { display: inline-flex; align-items: center; gap: 0.5rem; margin: 0; }
 .new-patients_facts svg { color: var(--base-color-brand--deep); }
 .coverage_component h2 { color: var(--base-color-neutral--white); }
+
+/* CDCP page: coverage cards, table, apply steps (Dec 2026 content doc) */
+.cdcp-cover_grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.cdcp_table thead th { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-color--text-secondary); }
+.cdcp_table td { font-family: var(--font--heading); font-weight: 600; color: var(--text-color--text-primary); }
+.cdcp-steps_list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.cdcp-steps_list > li { margin: 0; }
+.cdcp-steps_number {
+  display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  background-color: var(--base-color-brand--deep); color: var(--base-color-neutral--white); font-family: var(--font--heading); font-weight: 600;
+}
+.new-patients_split > .page-body_text { margin: 0; }
+@media screen and (max-width: 991px) { .cdcp-cover_grid, .cdcp-steps_list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media screen and (max-width: 767px) { .cdcp-cover_grid, .cdcp-steps_list { grid-template-columns: 1fr; } }

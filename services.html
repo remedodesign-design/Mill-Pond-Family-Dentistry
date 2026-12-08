@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/css/client-first.css">
 <link rel="stylesheet" href="/css/components.css?v=2">
 <link rel="stylesheet" href="/css/services.css">
-<link rel="stylesheet" href="/css/theme-client.css?v=17">
+<link rel="stylesheet" href="/css/theme-client.css?v=18">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -104,18 +104,31 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
-              <div class="navbar_dropdown-list" id="dd-services">
-                <span class="navbar_dropdown-group">Featured</span>
-                <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
-                <span class="navbar_dropdown-link is-static">Same-Day CEREC Crowns</span>
-                <span class="navbar_dropdown-divider"></span>
-                <span class="navbar_dropdown-link is-static">Family Dentistry</span>
-                <span class="navbar_dropdown-link is-static">Check-ups &amp; Preventive Care</span>
-                <span class="navbar_dropdown-link is-static">Restorative Treatment</span>
-                <span class="navbar_dropdown-link is-static">Prosthetics &amp; Appliances</span>
-                <span class="navbar_dropdown-link is-static">Teeth Whitening</span>
-                <span class="navbar_dropdown-link is-static">Emergencies</span>
+              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <div class="navbar_dropdown-list is-wide" id="dd-services">
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Featured</span>
+                  <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
+                  <a href="/same-day-crowns" class="navbar_dropdown-link">Same-Day CEREC Crowns</a>
+                  <span class="navbar_dropdown-group">General</span>
+                  <a href="/family-dentistry" class="navbar_dropdown-link">Family Dentistry</a>
+                  <a href="/preventative-care-dental-check" class="navbar_dropdown-link">Check-ups &amp; Preventive Care</a>
+                  <a href="/emergencies" class="navbar_dropdown-link">Emergency Dentistry</a>
+                  <a href="/gum-care" class="navbar_dropdown-link">Gum Care</a>
+                  <a href="/root-canal-therapy" class="navbar_dropdown-link">Root Canal Therapy</a>
+                  <a href="/laser-treatment" class="navbar_dropdown-link">Laser Treatment</a>
+                </div>
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Restorative</span>
+                  <a href="/restorative-treatment" class="navbar_dropdown-link">Restorative Dentistry</a>
+                  <a href="/dental-crowns-bridges" class="navbar_dropdown-link">Crowns &amp; Bridges</a>
+                  <a href="/dentures" class="navbar_dropdown-link">Dentures</a>
+                  <a href="/prosthetics-and-appliances" class="navbar_dropdown-link">Appliances &amp; Guards</a>
+                  <span class="navbar_dropdown-group">Cosmetic</span>
+                  <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
+                  <span class="navbar_dropdown-divider"></span>
+                  <a href="/services" class="navbar_dropdown-link is-all w--current" aria-current="page">All services</a>
+                </div>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -138,9 +151,9 @@
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
-          <a href="/dental-implants">Dental Implants</a><span>Same-Day CEREC Crowns</span><span>Family Dentistry</span><span>Check-ups &amp; Preventive Care</span><span>Restorative Treatment</span><span>Prosthetics &amp; Appliances</span><span>Teeth Whitening</span><span>Emergencies</span>
+          <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services" class="w--current" aria-current="page">All services</a>
         </div>
       </details>
       <a href="/new-patients" class="navbar_drawer-link">New Patients</a>
@@ -176,7 +189,7 @@
                 <a href="#featured" class="services-hero_jump-link">Featured</a>
                 <a href="#everyday-care" class="services-hero_jump-link">Everyday care</a>
                 <a href="#restorative" class="services-hero_jump-link">Restorative</a>
-                <a href="#cosmetic-comfort" class="services-hero_jump-link">Whitening</a>
+                <a href="#cosmetic" class="services-hero_jump-link">Whitening &amp; laser</a>
                 <a href="#emergency" class="services-hero_jump-link">Emergencies</a>
               </nav>
             </div>
@@ -228,7 +241,7 @@
                 <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="A patient being looked after in the dental chair" class="image-cover" loading="lazy"><!-- WIX STOCK: replace before launch --></div>
                 <div class="service-card_content">
                   <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth-shield"/></svg></span>
-                  <h3 class="heading-style-h3">Emergency Care</h3>
+                  <h3 class="heading-style-h3">Emergency Dentistry</h3>
                   <p class="service-card_description">Toothache or a broken tooth? Call us and we’ll see you as soon as we can.</p>
                   <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </div>
@@ -255,20 +268,19 @@
                 <a href="/family-dentistry" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-family"/></svg></span>
                   <h4 class="heading-style-h5">Family Dentistry</h4>
-                  <p class="services-item_text">Care for children, adults and seniors, with trusted specialists when you need them.</p>
+                  <p class="services-item_text">Dental care for children, teens, adults and seniors in one practice.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/preventative-care-dental-check" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-mirror"/></svg></span>
-                  <h4 class="heading-style-h5">Check-ups &amp; Cleanings</h4>
-                  <p class="services-item_text">Hygiene visits and exams, with an oral cancer screening at every check-up.</p>
+                  <h4 class="heading-style-h5">Preventative Care &amp; Dental Check-ups</h4>
+                  <p class="services-item_text">Exams, professional cleanings and oral cancer screening.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
-                <!-- GENERIC COPY: client asked for "Gum specialist"; "specialist" is a regulated title in Ontario, so the wording stays generic until credentials are confirmed. See CONTENT-TODO.md -->
-                <a href="/preventative-care-dental-check" class="services-item_component">
+                <a href="/gum-care" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-gum"/></svg></span>
                   <h4 class="heading-style-h5">Gum Care</h4>
-                  <p class="services-item_text">Cleanings, checks and treatment to keep your gums healthy and catch gum disease early.</p>
+                  <p class="services-item_text">Gum assessments and cleanings, with referral to a specialist when needed.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
@@ -282,36 +294,65 @@
               <div class="services-group_list">
                 <a href="/restorative-treatment" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-tooth"/></svg></span>
-                  <h4 class="heading-style-h5">Restorative Treatment</h4>
-                  <p class="services-item_text">Fillings, crowns, bridges, implants and dentures to restore your smile.</p>
+                  <h4 class="heading-style-h5">Restorative Dentistry</h4>
+                  <p class="services-item_text">Fillings, crowns, bridges and dentures to repair teeth.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
-                <!-- GENERIC COPY: see CONTENT-TODO.md -->
-                <a href="/restorative-treatment" class="services-item_component">
+                <a href="/dental-crowns-bridges" class="services-item_component">
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <h4 class="heading-style-h5">Dental Crowns &amp; Bridges</h4>
+                  <p class="services-item_text">Crowns protect damaged teeth; bridges replace missing ones.</p>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a href="/same-day-crowns" class="services-item_component">
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-crown"/></svg></span>
+                  <h4 class="heading-style-h5">Same-Day CEREC Crowns</h4>
+                  <p class="services-item_text">A custom crown designed, made and fitted in one visit.</p>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a href="/dental-implants" class="services-item_component">
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-implant"/></svg></span>
+                  <h4 class="heading-style-h5">Dental Implants</h4>
+                  <p class="services-item_text">A fixed replacement for one or more missing teeth.</p>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a href="/dentures" class="services-item_component">
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-denture"/></svg></span>
+                  <h4 class="heading-style-h5">Dentures</h4>
+                  <p class="services-item_text">Complete, partial, immediate and implant-supported dentures.</p>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a href="/root-canal-therapy" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-root"/></svg></span>
                   <h4 class="heading-style-h5">Root Canal Therapy</h4>
-                  <p class="services-item_text">Treats an infected or damaged tooth so you can keep it.</p>
+                  <p class="services-item_text">Assessment here, with referral to a root canal specialist.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
                 <a href="/prosthetics-and-appliances" class="services-item_component">
-                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-denture"/></svg></span>
-                  <h4 class="heading-style-h5">Prosthetics &amp; Appliances</h4>
-                  <p class="services-item_text">New or repaired dentures, plus night guards, sports guards and retainers.</p>
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-moon"/></svg></span>
+                  <h4 class="heading-style-h5">Dental Appliances &amp; Guards</h4>
+                  <p class="services-item_text">Night guards, sports mouthguards and other custom appliances.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
             </div>
 
-            <div class="services-group_component reveal" id="cosmetic-comfort">
+            <div class="services-group_component reveal" id="cosmetic">
               <div class="services-group_header">
-                <h3 class="heading-style-h3">Whitening</h3>
-                <p class="services-group_text">A brighter smile, safely, with trays made for your teeth.</p>
+                <h3 class="heading-style-h3">Whitening &amp; laser</h3>
+                <p class="services-group_text">Professional whitening and targeted laser care.</p>
               </div>
               <div class="services-group_list">
                 <a href="/teeth-whitening" class="services-item_component">
                   <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-tooth-sparkle"/></svg></span>
                   <h4 class="heading-style-h5">Teeth Whitening</h4>
-                  <p class="services-item_text">Custom take-home whitening trays made to fit your teeth.</p>
+                  <p class="services-item_text">Professional whitening with custom trays.</p>
+                  <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a href="/laser-treatment" class="services-item_component">
+                  <span class="icon-box_component is-small"><svg class="icon-embed-xsmall"><use href="#i-sparkle"/></svg></span>
+                  <h4 class="heading-style-h5">Laser Treatment</h4>
+                  <p class="services-item_text">Targeted laser care for selected gum and tooth procedures.</p>
                   <span class="services-item_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
                 </a>
               </div>
@@ -320,6 +361,7 @@
             <div class="services-group_component reveal" id="emergency">
               <div class="services-group_header">
                 <h3 class="heading-style-h3">Urgent care</h3>
+                <p class="services-group_text"><a href="/emergencies">Emergency Dentistry: what to do and what to expect</a></p>
               </div>
 <!-- shared:emergency (edit partials/emergency.html, then run tools/sync-shared.py) -->
             <div class="emergency-strip_component" role="region" aria-labelledby="emergency-heading">
@@ -560,6 +602,12 @@
             <div class="footer_heading">Services</div>
             <ul class="footer_link-list">
               <li><a href="/dental-implants" class="footer_link">Dental Implants</a></li>
+              <li><a href="/same-day-crowns" class="footer_link">Same-Day CEREC Crowns</a></li>
+              <li><a href="/family-dentistry" class="footer_link">Family Dentistry</a></li>
+              <li><a href="/emergencies" class="footer_link">Emergency Dentistry</a></li>
+              <li><a href="/teeth-whitening" class="footer_link">Teeth Whitening</a></li>
+              <li><a href="/restorative-treatment" class="footer_link">Restorative Dentistry</a></li>
+              <li><a href="/services" class="footer_link">All services</a></li>
             </ul>
           </div>
           <div>
