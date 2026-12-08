@@ -58,7 +58,7 @@ body { font-size: 1.0625rem; line-height: 1.65; }
   border-radius: var(--radius--round); padding: 0.875rem 1.75rem;
   font-family: var(--font--heading); font-weight: 600; font-size: 1rem; letter-spacing: 0; text-transform: none;
 }
-.button.is-secondary { border-color: var(--base-color-brand--deep); }
+.button.is-secondary { border-color: var(--base-color-brand--deep); color: var(--base-color-brand--deep-dark); } /* 4.5:1+ on the pale tints (design review 8 Dec) */
 .button.is-alternate { color: var(--base-color-brand--navy); }
 .button svg { flex: none; }
 
@@ -363,6 +363,7 @@ html { scroll-padding-top: calc(var(--ribbon-height) + var(--navbar-height) + 1r
 .section_doctor { --doctor-accent: #2c6390; } /* darker than Dental Blue: 5.1:1 on the slate tint */
 .doctor-feature_role { margin: -0.5rem 0 0; font-weight: 700; color: var(--doctor-accent); }
 .section_doctor .button.is-secondary { color: var(--doctor-accent); border-color: var(--doctor-accent); }
+.section_doctor .button.is-secondary:hover { background-color: var(--doctor-accent); color: var(--text-color--text-alternate); }
 .doctor-feature_facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; width: 100%; margin: 0.5rem 0 0; }
 .doctor-feature_fact { margin: 0; padding: 1rem 1.25rem; border-radius: var(--radius--medium); background-color: var(--base-color-neutral--white); border: 1px solid #dbe7f2; }
 .doctor-feature_fact dt { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-color--text-secondary); }

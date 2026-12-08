@@ -137,9 +137,11 @@
 .about-bio_header h4 { margin: 0; }
 .about-bio_avatar {
   flex: none; display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%;
-  background-color: var(--base-color-brand--pond); color: var(--base-color-neutral--white);
+  background-color: var(--base-color-brand--deep-dark); color: var(--base-color-neutral--white);
   font-family: var(--font--heading); font-weight: 600;
 }
+.about-bio_avatar.is-photo { overflow: hidden; background-color: var(--background-color--background-secondary); }
+.about-bio_avatar.is-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
 .about-bio_name { color: inherit; text-decoration: none; }
 .about-bio_name:hover { text-decoration: underline; }
 .about-bio_role { color: var(--text-color--text-secondary); font-size: 0.9375rem; }

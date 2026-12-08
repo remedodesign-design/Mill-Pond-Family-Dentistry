@@ -58,6 +58,7 @@
     const messageFor = f => {
       const v = f.validity, name = $(`label[for="${f.id}"]`, form)?.textContent.replace('*', '').trim() || 'This field';
       if (f.type === 'checkbox') return v.valueMissing ? 'Please tick the box so we can contact you about your appointment.' : '';
+      if (f.tagName === 'SELECT') return v.valueMissing ? 'Please choose what you need help with.' : '';
       if (v.valueMissing) return `Please enter your ${name.toLowerCase()}.`;
       if (v.typeMismatch) return 'Please enter a valid email address, like name@example.com.';
       if (v.patternMismatch) return 'Please enter a phone number with area code, like 519-555-0123.';
@@ -70,6 +71,9 @@
       if (err) { err.textContent = msg; err.hidden = !msg; }
       return !msg;
     };
+    /* Emergency reason: point to the phone instead of the one-business-day form reply */
+    const reason = $('#c-reason', form), note = $('[data-emergency-note]', form);
+    if (reason && note) reason.addEventListener('change', () => { note.hidden = reason.value !== 'emergency'; });
     fields.forEach(f => {
       f.addEventListener('blur', () => { if (f.hasAttribute('aria-invalid')) check(f); });
       f.addEventListener(f.type === 'checkbox' ? 'change' : 'input', () => { if (f.getAttribute('aria-invalid') === 'true') check(f); });

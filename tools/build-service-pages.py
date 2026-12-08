@@ -24,7 +24,7 @@ DOCS = ROOT / "content" / "docs"
 PAGES = [
     ("family-dentistry", "family", "Family Dentistry", "i-family", "hero-dentist-patient.jpg", "Dentist talking with a patient before a check-up",
      "Dental care for children, teens, adults and seniors in one practice.", ["preventative-care-dental-check", "emergencies", "restorative-treatment"]),
-    ("preventative-care-dental-check", "preventive", "Preventative Care & Dental Check-ups", "i-tooth", "why-patient-smiling.jpg", "A patient smiling during a check-up",
+    ("preventative-care-dental-check", "preventive", "Check-ups & Preventive Care", "i-tooth", "why-patient-smiling.jpg", "A patient smiling during a check-up",
      "Exams, professional cleanings and oral cancer screening.", ["family-dentistry", "gum-care", "dental-appliances"]),
     ("emergencies", "emergency", "Emergency Dentistry", "i-tooth-shield", "patient-in-chair.jpg", "A patient being looked after in the dental chair",
      "Prompt attention for toothaches, broken teeth and other urgent problems.", ["root-canal-therapy", "dental-crowns-bridges", "family-dentistry"]),
@@ -68,6 +68,31 @@ SIDEBAR_NOTE = {"dental-implants": "Your consultation and final crown or bridge 
 # Shown at the top of the page body, before the doc copy (client email, 8 Dec 2026)
 BODY_NOTE = {"gum-care": "<strong>How gum care works at Mill Pond:</strong> your gums are checked at every visit, and our dentist and hygienists provide gum assessments and professional cleanings here. If you need specialist gum treatment, we refer you to a gum specialist (periodontist) and help coordinate your care.",
              "root-canal-therapy": "<strong>How root canal care works at Mill Pond:</strong> if a tooth is causing pain or shows signs of infection, your dentist here examines it, takes X-rays if needed and explains your options. When root canal therapy is needed, we refer you to a root canal specialist (endodontist) and help coordinate your care."}
+
+
+# Pages where a visitor is likely in pain: calling is the main action, the request form comes second (design review, 8 Dec 2026)
+CALL_FIRST = {"emergencies"}
+REQ_BTN = '<a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>'
+CALL_BTN = '<a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>'
+
+
+def call_first(page):
+    head, rest = page.split("<main", 1)
+    main, tail = rest.split("</main>", 1)
+    pair = re.compile(re.escape(REQ_BTN) + r"(\s*)" + re.escape(CALL_BTN))
+    swapped = (CALL_BTN.replace("button is-secondary is-icon", "button is-icon"), REQ_BTN.replace('class="button is-icon"', 'class="button is-secondary is-icon"'))
+    main, n = pair.subn(lambda m: swapped[0] + m.group(1) + swapped[1], main)
+    assert n >= 2, n
+    head = head.replace("<body>", '<body class="is-call-first">', 1)
+    return head + "<main" + main + "</main>" + tail
+
+
+def tagline(text, heading, ind):
+    """Small label above a heading, left out when it only repeats words already in the heading (design review, 8 Dec 2026)."""
+    words = lambda t: set(re.findall(r"[a-z’']+", plain(t).lower()))
+    if words(text) <= words(heading):
+        return ""
+    return " " * ind + f'<div class="text-style-tagline">{inline(text)}</div>' + "\n"
 
 
 def url(slug):
@@ -365,8 +390,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
             </nav>
             <div class="service-detail-hero_component">
               <div class="service-detail-hero_content">
-                <div class="text-style-tagline">{inline(title or name)}</div>
-                <h1 class="heading-style-h1">{inline(h1)}</h1>
+{tagline(title or name, h1, 16)}                <h1 class="heading-style-h1">{inline(h1)}</h1>
                 {"".join(f'<p class="text-size-large text-style-muted max-width-medium">{inline(l)}</p>' for l in lead[1])}
                 <div class="button-group">
                   <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
@@ -393,7 +417,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
               </div>
               <aside class="service-detail-sidebar_component" aria-label="Book this service">
                 <div class="service-detail-sidebar_card">
-                  <h2 class="heading-style-h4">Book a visit</h2>
+                  <h2 class="heading-style-h4">Request an appointment</h2>
                   <p class="text-size-small text-style-muted">New patients are always welcome. Send us a request and our team will help you arrange a time.</p>{side_note_html}
                   <div class="service-detail-sidebar_buttons">
                     <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
@@ -486,8 +510,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
         <div class="container-medium">
           <div class="padding-section-large">
             <div class="section-header_component is-center reveal">
-              <div class="text-style-tagline">Questions</div>
-              <h2 class="heading-style-h2">{inline(heading)}</h2>
+{tagline("Questions", heading, 14)}              <h2 class="heading-style-h2">{inline(heading)}</h2>
             </div>
             <div class="spacer-large"></div>
             <div class="faq_list">
@@ -554,6 +577,8 @@ def build(slug, doc, name, icon, img, alt, desc, related):
 <!-- /shared:contact-form -->
 ''')
     page = head + "\n".join(parts) + "\n" + FOOT
+    if slug in CALL_FIRST:
+        page = call_first(page)
     (ROOT / f"{file}.html").write_text(page, encoding="utf-8", newline="\n")
     print(f"built {file}.html  ({len(body)} body blocks, steps={'yes' if steps else 'no'}, faq={len(faq_items(faq[1])) if faq else 0}, closing={'yes' if closing else 'no'})")
 
