@@ -88,7 +88,7 @@ def inline(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     s = s.replace("’", "’").replace("'", "’")
-    s = re.sub(r"reception@mpdental\.ca(?!</a>)", '<a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a>', s)
+    s = re.sub(r"(?<![:>])reception@mpdental\.ca(?!</a>)", '<a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a>', s)
     s = s.replace('<a href="mailto:reception@mpdental.ca"><a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></a>', '<a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a>')
     s = re.sub(r"(?<![\d>-])519-268-3351(?!</a>)", '<a href="tel:+15192683351">519-268-3351</a>', s)
     return s
@@ -146,7 +146,8 @@ def parse(md):
 
 # ------------------------------------------------------------------ render --
 def render_p(lines):
-    return "<p>" + "<br>".join(inline(l) for l in lines) + "</p>"
+    # Lines with a single line break between them are separate paragraphs in the docs
+    return "".join(f"<p>{inline(l)}</p>" for l in lines)
 
 
 def render_blocks(blocks, h2="h2", h3="h3"):
@@ -366,7 +367,7 @@ def build(slug, doc, name, icon, img, alt, desc, related):
               <div class="service-detail-hero_content">
                 <div class="text-style-tagline">{inline(title or name)}</div>
                 <h1 class="heading-style-h1">{inline(h1)}</h1>
-                <p class="text-size-large text-style-muted max-width-medium">{"<br>".join(inline(l) for l in lead[1])}</p>
+                {"".join(f'<p class="text-size-large text-style-muted max-width-medium">{inline(l)}</p>' for l in lead[1])}
                 <div class="button-group">
                   <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
                   <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
