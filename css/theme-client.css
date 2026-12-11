@@ -505,4 +505,3 @@ a.team-member_item:focus-visible { outline-color: var(--base-color-brand--deep);
 .about-bios_grid.is-single .text-rich-text > p { max-width: 70ch; }
 /* Hide the floating Google reviews badge while the mobile menu is open (it draws over the drawer).
    Elfsight renders it in a portal at the end of <body>; its children force visibility, so use display. */
-body.is-menu-open > .es-portal-root { display: none !important; }
