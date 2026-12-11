@@ -58,7 +58,7 @@ body { font-size: 1.0625rem; line-height: 1.65; }
   border-radius: var(--radius--round); padding: 0.875rem 1.75rem;
   font-family: var(--font--heading); font-weight: 600; font-size: 1rem; letter-spacing: 0; text-transform: none;
 }
-.button.is-secondary { border-color: var(--base-color-brand--deep); }
+.button.is-secondary { border-color: var(--base-color-brand--deep); color: var(--base-color-brand--deep-dark); } /* 4.5:1+ on the pale tints (design review 8 Dec) */
 .button.is-alternate { color: var(--base-color-brand--navy); }
 .button svg { flex: none; }
 
@@ -297,7 +297,7 @@ html { scroll-padding-top: calc(var(--ribbon-height) + var(--navbar-height) + 1r
 .v1-hero_book { font-size: 0.9375rem; color: var(--base-color-brand--navy); }
 .v1-hero_book a { color: var(--base-color-brand--deep); font-weight: 700; }
 .navbar_drawer-book { color: var(--base-color-brand--deep); font-weight: 700; }
-.footer_cta-note { margin-top: 0.5rem; font-size: 0.9375rem; color: rgba(255, 255, 255, 0.78); }
+.footer_cta-note { max-width: 65ch; margin-top: 0.5rem; font-size: 0.9375rem; color: rgba(255, 255, 255, 0.78); }
 .footer_cta-note a { color: var(--base-color-neutral--white); text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* Google reviews in the footer (Dr. MacHardy feedback) -------------------- */
@@ -363,6 +363,7 @@ html { scroll-padding-top: calc(var(--ribbon-height) + var(--navbar-height) + 1r
 .section_doctor { --doctor-accent: #2c6390; } /* darker than Dental Blue: 5.1:1 on the slate tint */
 .doctor-feature_role { margin: -0.5rem 0 0; font-weight: 700; color: var(--doctor-accent); }
 .section_doctor .button.is-secondary { color: var(--doctor-accent); border-color: var(--doctor-accent); }
+.section_doctor .button.is-secondary:hover { background-color: var(--doctor-accent); color: var(--text-color--text-alternate); }
 .doctor-feature_facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; width: 100%; margin: 0.5rem 0 0; }
 .doctor-feature_fact { margin: 0; padding: 1rem 1.25rem; border-radius: var(--radius--medium); background-color: var(--base-color-neutral--white); border: 1px solid #dbe7f2; }
 .doctor-feature_fact dt { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-color--text-secondary); }
@@ -440,6 +441,67 @@ span.icon-row_link:hover svg { transform: none; }
 /* Services menu: only Dental Implants is a link, the rest are plain text */
 .navbar_dropdown-link.is-static { cursor: default; display: block; }
 .navbar_dropdown-link.is-static:hover { background-color: transparent; color: var(--text-color--text-primary); }
-.navbar_dropdown-list a.navbar_dropdown-link[href="/dental-implants"] { color: var(--text-color--text-brand); font-weight: 600; }
 .navbar_drawer-sub span { padding: 0.5rem 0; color: var(--text-color--text-primary); font-size: 1.0625rem; }
-.navbar_drawer-sub a[href="/dental-implants"] { color: var(--text-color--text-brand); font-weight: 600; }
+
+/* Services mega dropdown: two columns plus a full-width "View all services" row (8 Dec 2026) */
+.navbar_dropdown-list.is-wide { display: grid; grid-template-columns: repeat(2, auto); column-gap: 0.5rem; min-width: 0; width: max-content; left: 50%; transform: translate(-50%, -0.25rem); }
+.navbar_dropdown:hover .navbar_dropdown-list.is-wide,
+.navbar_dropdown.is-open .navbar_dropdown-list.is-wide { transform: translate(-50%, 0); }
+.navbar_dropdown-col { display: flex; flex-direction: column; min-width: 13.5rem; }
+.navbar_dropdown-link.is-all { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; padding-top: 0.875rem; padding-bottom: 0.875rem; border-top: 1px solid var(--border-color--border-primary); font-weight: 600; color: var(--text-color--text-brand); }
+
+/* Buttons placed inside rich text keep button colours (rich-text link hover made the label unreadable) */
+.text-rich-text a.button, .text-rich-text a.button:hover { color: var(--text-color--text-alternate); text-decoration: none; }
+.text-rich-text a.button.is-secondary { color: var(--base-color-brand--deep); }
+.text-rich-text a.button.is-secondary:hover { color: var(--text-color--text-alternate); }
+
+/* ===== Accessibility fixes (WCAG audit, 8 Dec 2026) ===================== */
+/* Escape closes a menu opened by hover too; it stays shut until the pointer leaves */
+.navbar_dropdown.is-dismissed:hover .navbar_dropdown-list { opacity: 0; visibility: hidden; }
+/* C1–C6: Dental Blue text on Light Blue is 4.2:1, so use the darker blue there (5.8:1) */
+.contact-form_card.is-mist, .location_card, .section_home-trust, .navbar_dropdown-list {
+  --text-color--text-brand: var(--base-color-brand--deep-dark);
+  --link-color--link-primary: var(--base-color-brand--deep-dark);
+}
+/* C7–C10: focus rings that show on every surface */
+.footer_component :focus-visible, .background-color-alternate :focus-visible { outline-color: var(--base-color-brand--pond); }
+.home-story_visual :focus-visible, .section_insurance :focus-visible, .coverage_component :focus-visible, .button.is-alternate:focus-visible { outline-color: var(--base-color-neutral--white); }
+.form_input:focus { outline-color: var(--base-color-brand--deep); }
+a.team-member_item:focus-visible { outline-color: var(--base-color-brand--deep); }
+/* E1: the agency credit is a link, so it needs more than colour to show it */
+.footer_bottom span > .footer_link { text-decoration: underline; text-underline-offset: 0.2em; }
+/* A1: skip link, visible on keyboard focus */
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 1000; padding: 0.75rem 1.25rem; border-radius: var(--radius--small); background-color: var(--base-color-brand--navy); color: var(--base-color-neutral--white); font-weight: 600; text-decoration: none; }
+.skip-link:focus { top: 1rem; outline-color: var(--base-color-brand--pond); }
+.skip-link:hover, .skip-link:focus { color: var(--base-color-neutral--white); text-decoration: underline; }
+/* E2: pause control for the looping trust strip */
+.section_home-trust { position: relative; }
+.home-trust_pause { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); z-index: 1; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--base-color-brand--pond); border-radius: 50%; background-color: var(--base-color-neutral--white); color: var(--base-color-brand--deep-dark); cursor: pointer; }
+.home-trust_pause:hover { border-color: var(--base-color-brand--deep); }
+.home-trust_pause-icon { display: flex; gap: 0.25rem; }
+.home-trust_pause-icon::before, .home-trust_pause-icon::after { content: ""; width: 0.25rem; height: 0.875rem; border-radius: 1px; background-color: currentColor; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon { gap: 0; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon::before { width: 0; height: 0; border-radius: 0; background: none; border-style: solid; border-width: 0.4375rem 0 0.4375rem 0.75rem; border-color: transparent transparent transparent currentColor; margin-left: 0.1875rem; }
+.home-trust_pause[aria-pressed="true"] .home-trust_pause-icon::after { display: none; }
+.home-trust_marquee.is-paused .home-trust_group { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .home-trust_pause { display: none; } }
+
+/* ==========================================================================
+   Responsive audit fixes (10–11 Dec 2026, see Handoff-Responsive-2026-12-10.md)
+   ========================================================================== */
+/* W2. Coverage band: the three cards are too narrow on wide desktops too, so stack them (icon beside text)
+   from 1280px up, matching the 992–1279px rule above */
+@media screen and (min-width: 1280px) {
+  .insurance_list { grid-template-columns: 1fr; }
+  .insurance_item { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; align-items: start; }
+  .insurance_item .insurance_icon { grid-row: span 2; margin-top: 0.125rem; }
+}
+/* W3. Home tap targets: trust-strip reviews link and the "Our story" address link */
+.home-trust_link { display: inline-block; padding: 0.75rem 0; }
+.home-story_address { min-height: 2.75rem; }
+/* W4. About bios: the "Read … bio" link only as wide as its text, 44px tall;
+   Dr. MacHardy's full-width card keeps a readable line length */
+.about-bio_link { align-self: flex-start; min-height: 2.75rem; }
+.about-bios_grid.is-single .text-rich-text > p { max-width: 70ch; }
+/* Hide the floating Google reviews badge while the mobile menu is open (it draws over the drawer).
+   Elfsight renders it in a portal at the end of <body>; its children force visibility, so use display. */

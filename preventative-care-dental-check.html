@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Check-ups &amp; Preventive Care in Dorchester, ON | Mill Pond Dental Care</title>
-<meta name="description" content="Dental check-ups, hygiene cleanings and oral cancer screening in Dorchester, Ontario. Keep problems small and easy to manage. CDCP accepted.">
+<title>Preventative Dental Care and Check-ups in Dorchester, ON | Mill Pond Dental Care</title>
+<meta name="description" content="Taking care of your teeth involves more than brushing twice a day and remembering to floss. Even when your teeth feel perfectly fine, changes can…">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=2">
-<link rel="stylesheet" href="/css/service-detail.css">
-<link rel="stylesheet" href="/css/theme-client.css?v=17">
-<link rel="stylesheet" href="/css/pages.css?v=3">
+<link rel="stylesheet" href="/css/components.css?v=4">
+<link rel="stylesheet" href="/css/service-detail.css?v=5">
+<link rel="stylesheet" href="/css/theme-client.css?v=24">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -68,13 +67,14 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
         <div class="ribbon_container">
           <a href="/hours#location" class="ribbon_item ribbon_address"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-pin"/></svg>4085 Hamilton Rd, Dorchester, ON N0L 1G2</a>
           <div class="ribbon_right">
-            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book online</a>
+            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book hygiene or emergency online</a>
             <a href="tel:+15192683351" class="ribbon_item ribbon_phone"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
             <div class="ribbon_social">
               <a href="https://www.facebook.com/millponddental" class="ribbon_social-link" aria-label="Mill Pond Dental Care on Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
@@ -96,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -105,18 +105,30 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
-              <div class="navbar_dropdown-list" id="dd-services">
-                <span class="navbar_dropdown-group">Featured</span>
-                <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
-                <span class="navbar_dropdown-link is-static">Same-Day CEREC Crowns</span>
-                <span class="navbar_dropdown-divider"></span>
-                <span class="navbar_dropdown-link is-static">Family Dentistry</span>
-                <span class="navbar_dropdown-link is-static">Check-ups &amp; Preventive Care</span>
-                <span class="navbar_dropdown-link is-static">Restorative Treatment</span>
-                <span class="navbar_dropdown-link is-static">Prosthetics &amp; Appliances</span>
-                <span class="navbar_dropdown-link is-static">Teeth Whitening</span>
-                <span class="navbar_dropdown-link is-static">Emergencies</span>
+              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="navbar_dropdown-list is-wide" id="dd-services">
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Featured</span>
+                  <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
+                  <a href="/same-day-crowns" class="navbar_dropdown-link">Same-Day CEREC Crowns</a>
+                  <span class="navbar_dropdown-group">General</span>
+                  <a href="/family-dentistry" class="navbar_dropdown-link">Family Dentistry</a>
+                  <a href="/preventative-care-dental-check" class="navbar_dropdown-link w--current" aria-current="page">Check-ups &amp; Preventive Care</a>
+                  <a href="/emergencies" class="navbar_dropdown-link">Emergency Dentistry</a>
+                  <a href="/gum-care" class="navbar_dropdown-link">Gum Care</a>
+                  <a href="/root-canal-therapy" class="navbar_dropdown-link">Root Canal Therapy</a>
+                  <a href="/laser-treatment" class="navbar_dropdown-link">Laser Treatment</a>
+                </div>
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Restorative</span>
+                  <a href="/restorative-treatment" class="navbar_dropdown-link">Restorative Dentistry</a>
+                  <a href="/dental-crowns-bridges" class="navbar_dropdown-link">Dental Crowns &amp; Bridges</a>
+                  <a href="/dentures" class="navbar_dropdown-link">Dentures</a>
+                  <a href="/prosthetics-and-appliances" class="navbar_dropdown-link">Dental Appliances &amp; Guards</a>
+                  <span class="navbar_dropdown-group">Cosmetic</span>
+                  <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
+                </div>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -125,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -133,23 +145,23 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
-          <a href="/dental-implants">Dental Implants</a><span>Same-Day CEREC Crowns</span><span>Family Dentistry</span><span>Check-ups &amp; Preventive Care</span><span>Restorative Treatment</span><span>Prosthetics &amp; Appliances</span><span>Teeth Whitening</span><span>Emergencies</span>
+          <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check" class="w--current" aria-current="page">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
       </details>
       <a href="/new-patients" class="navbar_drawer-link">New Patients</a>
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -158,46 +170,54 @@
 <!-- /shared:header -->
 
   <main class="main-wrapper" id="top">
-
+    <!-- built from content/docs/preventive.md by tools/build-service-pages.py: edit the doc copy there, not here -->
     <!-- 01 Service hero ===================================================== -->
     <section class="section_service-detail-hero">
       <div class="padding-global">
         <div class="container-large">
           <div class="padding-section-medium">
-            <nav class="breadcrumb_component" aria-label="Breadcrumb"><ol class="breadcrumb_list"><li><a href="/" class="breadcrumb_link">Home</a></li><li><a href="/services" class="breadcrumb_link">Services</a></li><li><span aria-current="page">Check-ups &amp; Preventive Care</span></li></ol></nav>
+            <nav class="breadcrumb_component" aria-label="Breadcrumb">
+              <ol class="breadcrumb_list">
+                <li><a href="/" class="breadcrumb_link">Home</a></li>
+                <li><a href="/services" class="breadcrumb_link">Services</a></li>
+                <li><span aria-current="page">Check-ups &amp; Preventive Care</span></li>
+              </ol>
+            </nav>
             <div class="service-detail-hero_component">
               <div class="service-detail-hero_content">
-                <div class="text-style-tagline">Elevating your health</div>
-                <h1 class="heading-style-h1">Check-ups &amp; Preventive Care</h1>
-                <p class="text-size-large text-style-muted max-width-medium">Prevention is key to your oral and overall health. Regular hygiene visits keep your mouth healthy, and your check-up lets us find concerns while they are small and easy to manage.</p>
+                <div class="text-style-tagline">Preventative Care &amp; Dental Check-ups</div>
+                <h1 class="heading-style-h1">Preventative Dental Care and Check-ups in Dorchester, ON</h1>
+                <p class="text-size-large text-style-muted max-width-medium">Taking care of your teeth involves more than brushing twice a day and remembering to floss. Even when your teeth feel perfectly fine, changes can develop in your mouth that are not always easy to notice. A small area of tooth decay, early gum inflammation or gradual enamel wear may not cause obvious symptoms at first. This is one of the reasons regular dental visits are an important part of maintaining your oral health.</p>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-hero_image-wrapper">
-                <div class="image-slot_component"><img src="/assets/stock/why-patient-smiling.jpg" alt="A patient smiling during a check-up" class="image-cover" loading="lazy"></div>
+                <div class="image-slot_component"><img src="/assets/stock/why-patient-smiling.jpg" alt="A patient smiling during a check-up" class="image-cover">
+                </div>
               </div>
             </div>
+<!-- kept-facts -->
             <ul class="service-detail-facts_list" aria-label="Quick facts">
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-tooth"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth"/></svg></span>
                 <div><div class="service-detail-facts_label">Includes</div><div class="service-detail-facts_value">Exam, cleaning and oral cancer screening</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-clock"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-clock"/></svg></span>
                 <div><div class="service-detail-facts_label">How often</div><div class="service-detail-facts_value">Usually every 6 to 12 months</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-shield"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-shield"/></svg></span>
                 <div><div class="service-detail-facts_label">Coverage</div><div class="service-detail-facts_value">CDCP accepted; claims sent electronically to most insurers</div></div>
               </li>
             </ul>
+<!-- /kept-facts -->
           </div>
         </div>
       </div>
     </section>
-
     <!-- 02 Body + sticky sidebar ============================================ -->
     <section class="section_service-detail-body">
       <div class="padding-global">
@@ -205,43 +225,105 @@
           <div class="padding-section-medium">
             <div class="service-detail-body_component">
               <div class="text-rich-text service-detail-body_rich-text">
-                <h2>Why regular check-ups matter</h2>
-                <p>A healthy mouth supports your overall health and wellness. Regular hygiene visits remove the plaque and tartar that brushing and flossing miss, and your check-up exam lets us spot decay, gum problems and other concerns early, when they are easier and less costly to treat.</p>
-                <h2>What’s included</h2>
+                <p>Preventative dental care focuses on keeping your teeth and gums healthy while identifying potential concerns before they become more complicated to manage. Through routine dental check-ups, professional dental cleanings and personalized oral health guidance, you can take a more proactive approach to your dental health.</p>
+                <p>At Mill Pond Dental Care, patients in Dorchester can access preventative dental care designed around their individual needs. Whether you are due for your regular examination, need a professional cleaning or want advice on improving your daily oral hygiene routine, maintaining consistent dental visits can help you stay informed about your oral health.</p>
+                <h2>Why Are Regular Dental Check-ups Important?</h2>
+                <p>It is easy to postpone a dental appointment when you are not experiencing pain or discomfort. However, the absence of symptoms does not always mean everything is healthy. Certain dental concerns can develop gradually, making routine examinations valuable even when your teeth feel normal.</p>
+                <p>Regular dental check-ups allow your dentist to assess different aspects of your oral health, including:</p>
                 <ul>
-                  <li><strong>A cleaning with one of our dental hygienists.</strong> Gentle scaling and polishing, plus tips for your routine at home.</li>
-                  <li><strong>A check-up exam with your dentist.</strong> We look at your teeth, gums, bite and any existing fillings or crowns.</li>
-                  <li><strong>X-rays when you need them.</strong> Only when they help us see something we can’t see otherwise.</li>
-                  <li><strong>Oral cancer screening at every visit.</strong> A quick, routine part of your exam.</li>
+                  <li><strong>Tooth decay:</strong> Identifying areas of early decay and determining whether treatment or monitoring is appropriate.</li>
+                  <li><strong>Gum health:</strong> Checking for signs of gingivitis, gum inflammation and other periodontal concerns.</li>
+                  <li><strong>Existing dental work:</strong> Examining fillings, crowns and other restorations for signs of wear or damage.</li>
+                  <li><strong>Bite and tooth alignment:</strong> Assessing how your upper and lower teeth come together.</li>
+                  <li><strong>Oral soft tissues:</strong> Checking the tongue, cheeks, gums and other tissues for unusual changes.</li>
+                  <li><strong>Plaque and tartar accumulation:</strong> Identifying areas that may benefit from professional cleaning.</li>
                 </ul>
-                <h2>Gum care</h2>
-                <p>Your oral health and your general health are deeply connected. If we see early signs of gum disease, we’ll explain what’s happening and plan cleanings and home care to bring your gums back to health.</p>
+                <p>The frequency of dental check-ups depends on your oral health, dental history and individual risk factors. While some patients benefit from examinations every six months, others may need appointments more or less frequently based on their dentist’s recommendations.</p>
+                <h2>What Happens During a Routine Dental Examination?</h2>
+                <p>If you have not visited a dentist in a while, knowing what to expect can make scheduling an appointment feel easier. A routine dental examination is an opportunity for your dentist to evaluate your current oral health and discuss any concerns you may have.</p>
+                <p>Depending on your needs, your dental check-up may include:</p>
+                <ul>
+                  <li><strong>Reviewing your dental history:</strong> Your dentist may ask about changes in your oral health, medications, previous dental treatments and any symptoms you have noticed.</li>
+                  <li><strong>Examining your teeth:</strong> Each tooth is assessed for signs of decay, cracks, damage, enamel wear and other concerns.</li>
+                  <li><strong>Checking your gums:</strong> Your dentist examines the gum tissue for redness, swelling, bleeding or other signs of inflammation.</li>
+                  <li><strong>Assessing your bite:</strong> Your bite and the positioning of your teeth may be evaluated to identify concerns that could affect oral function.</li>
+                  <li><strong>Oral cancer screening:</strong> An examination of the oral soft tissues may help identify unusual changes that require further assessment.</li>
+                  <li><strong>Dental X-rays when needed:</strong> Depending on your dental history and clinical findings, X-rays may be recommended to examine areas that cannot be fully evaluated during a visual examination.</li>
+                </ul>
+                <p>Following your examination, your dentist can explain their findings and discuss any recommended treatment or preventative measures.</p>
+                <h2>How Does Professional Dental Cleaning Help Maintain Oral Health?</h2>
+                <p>Daily brushing and flossing are essential, but they cannot always remove every deposit that accumulates on your teeth. Plaque is a sticky bacterial film that forms naturally throughout the day. When it is not removed effectively, it can harden into tartar, which cannot be eliminated with regular brushing alone.</p>
+                <p>Professional dental cleaning helps remove plaque and tartar from areas that may be difficult to reach at home.</p>
+                <p>A dental cleaning may involve:</p>
+                <ul>
+                  <li>Removing plaque and hardened tartar from tooth surfaces and around the gumline.</li>
+                  <li>Cleaning areas between the teeth where deposits may accumulate.</li>
+                  <li>Polishing the teeth to help remove certain surface stains.</li>
+                  <li>Assessing areas where plaque tends to build up.</li>
+                  <li>Providing guidance on brushing and flossing techniques.</li>
+                </ul>
+                <p>Professional dental cleanings are particularly helpful for patients who experience frequent plaque accumulation, have a history of gum disease or find it difficult to clean certain areas thoroughly.</p>
+                <p>The recommended cleaning frequency varies. Your dentist or dental hygienist can suggest an appropriate schedule based on your gum health, oral hygiene habits and individual needs.</p>
+                <h2>What Preventative Dental Treatments Can Help Protect Your Teeth?</h2>
+                <p>Preventative dental care is not limited to examinations and cleanings. Depending on your age, dental history and risk of developing certain conditions, your dental team may recommend additional measures.</p>
+                <p>Some preventative services and recommendations include:</p>
+                <ul>
+                  <li><strong>Fluoride treatments:</strong> Professional fluoride applications may help strengthen tooth enamel and reduce the risk of tooth decay, particularly for patients with an increased risk of cavities.</li>
+                  <li><strong>Dental sealants:</strong> These protective coatings are commonly recommended for certain back teeth, particularly in children and teenagers. They help cover the deep grooves where food particles and bacteria can collect.</li>
+                  <li><strong>Gum health assessments:</strong> Regular monitoring can help identify early signs of gum disease and determine whether additional periodontal care is needed.</li>
+                  <li><strong>Custom night guards:</strong> Patients who grind or clench their teeth may benefit from a custom-fitted night guard to help protect their teeth from excessive wear.</li>
+                  <li><strong>Personalized oral hygiene advice:</strong> Your dentist or hygienist can recommend suitable brushing techniques, flossing methods and oral care products based on your needs.</li>
+                </ul>
+                <p>Not every patient requires every preventative service. Recommendations should be based on an assessment of your oral health rather than a one-size-fits-all approach.</p>
+                <h2>How Often Should You Visit the Dentist for a Check-up?</h2>
+                <p>There is no single dental visit schedule that works for everyone. The appropriate frequency depends on factors such as your history of cavities, gum health, age, medical history, oral hygiene habits and susceptibility to dental problems.</p>
+                <p>Some patients with stable oral health may be advised to attend routine dental examinations approximately every six months. Others, particularly those with a history of gum disease or a higher risk of tooth decay, may benefit from more frequent monitoring.</p>
+                <p>It is also important not to wait for your next scheduled check-up if you notice changes such as:</p>
+                <ul>
+                  <li>Bleeding gums when brushing or flossing.</li>
+                  <li>Persistent bad breath.</li>
+                  <li>New or increasing tooth sensitivity.</li>
+                  <li>Changes in the appearance of your gums.</li>
+                  <li>Discomfort when chewing.</li>
+                  <li>A chipped, cracked or damaged tooth.</li>
+                </ul>
+                <p>These symptoms do not necessarily indicate a serious dental problem, but they are worth discussing with your dentist.</p>
+                <h2>Simple Daily Habits That Support Preventative Dental Care</h2>
+                <p>Your dental appointments are only one part of maintaining good oral health. What you do between visits also matters. Consistent daily habits can help reduce plaque accumulation, support gum health, and lower your risk of developing common dental concerns.</p>
+                <p>Consider incorporating these habits into your routine:</p>
+                <ul>
+                  <li>Brush your teeth twice daily for two minutes using a fluoride toothpaste.</li>
+                  <li>Use a soft-bristled toothbrush and gentle brushing movements.</li>
+                  <li>Clean between your teeth every day using dental floss or an appropriate interdental cleaning aid.</li>
+                  <li>Limit frequent consumption of sugary snacks and beverages.</li>
+                  <li>Drink water regularly throughout the day.</li>
+                  <li>Replace your toothbrush or toothbrush head when the bristles become worn.</li>
+                  <li>Avoid smoking and tobacco products.</li>
+                  <li>Follow your dentist’s recommendations for additional oral care.</li>
+                </ul>
+                <p>Small, consistent changes can make everyday oral hygiene easier to maintain. Combining these habits with regular preventative dental care provides a practical approach to looking after your smile.</p>
               </div>
-
               <aside class="service-detail-sidebar_component" aria-label="Book this service">
                 <div class="service-detail-sidebar_card">
-                  <h2 class="heading-style-h4">Book a check-up</h2>
-                  <p class="text-size-small text-style-muted">New patients are welcome: send us a request or call. Existing patients can also book routine hygiene visits online.</p>
+                  <h2 class="heading-style-h4">Request an appointment</h2>
+                  <p class="text-size-small text-style-muted">New patients are always welcome. Send us a request and our team will help you arrange a time.</p>
                   <div class="service-detail-sidebar_buttons">
-                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                   </div>
                   <ul class="info-list_component service-detail-sidebar_info">
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
                   </ul>
-                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall"><use href="#i-check"/></svg></span>CDCP accepted</div>
+                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-check"/></svg></span>CDCP accepted</div>
                 </div>
                 <nav class="service-detail-sidebar_card is-secondary" aria-label="Other services">
                   <h2 class="heading-style-h6 text-style-allcaps text-style-muted">Other services</h2>
                   <ul class="service-detail-sidebar_links">
-                    <li><a href="/family-dentistry" class="service-detail-sidebar_link">Family Dentistry<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/restorative-treatment" class="service-detail-sidebar_link">Restorative Treatment<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/prosthetics-and-appliances" class="service-detail-sidebar_link">Prosthetics &amp; Appliances<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/teeth-whitening" class="service-detail-sidebar_link">Teeth Whitening<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/emergencies" class="service-detail-sidebar_link">Emergency Care<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/family-dentistry" class="service-detail-sidebar_link">Family Dentistry<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/gum-care" class="service-detail-sidebar_link">Gum Care<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/prosthetics-and-appliances" class="service-detail-sidebar_link">Dental Appliances &amp; Guards<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                   </ul>
                 </nav>
               </aside>
@@ -250,44 +332,6 @@
         </div>
       </div>
     </section>
-
-    <!-- 03 How it works ===================================================== -->
-    <section class="section_service-detail-steps background-color-secondary">
-      <div class="padding-global">
-        <div class="container-large">
-          <div class="padding-section-large">
-            <div class="section-header_component reveal">
-              <div class="text-style-tagline">Step by step</div>
-              <h2 class="heading-style-h2">How a check-up works</h2>
-            </div>
-            <div class="spacer-large"></div>
-            <ol class="service-detail-steps_list">
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">1</span>
-                <h3 class="heading-style-h4">Request an appointment or call</h3>
-                <p>Send us a request online, or call reception and we’ll find a time together.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">2</span>
-                <h3 class="heading-style-h4">Cleaning</h3>
-                <p>One of our hygienists cleans and polishes your teeth and checks your gums.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">3</span>
-                <h3 class="heading-style-h4">Exam</h3>
-                <p>Your dentist checks your teeth and gums, reviews any X-rays and screens for oral cancer.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">4</span>
-                <h3 class="heading-style-h4">Next visit</h3>
-                <p>We suggest how often to come back, based on your needs.</p>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 04 Cost & insurance ================================================= -->
 <!-- shared:insurance (edit partials/insurance.html, then run tools/sync-shared.py) -->
     <section class="section_insurance background-color-alternate" id="insurance">
@@ -299,21 +343,21 @@
               <div class="insurance_content reveal">
                 <h2 class="heading-style-h2">Coverage made simple</h2>
                 <p class="text-size-medium insurance_text">We accept the Canadian Dental Care Plan and work with most insurance companies. We don’t bill insurers directly, except for government plans, but we send your claims and estimates electronically on your behalf. After your exam you’ll get a written estimate before any work begins.</p>
-                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></div>
+                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
               </div>
               <ul class="insurance_list">
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-shield"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-shield"/></svg>
                   <h3>CDCP accepted</h3>
                   <p>Government plans, including the Canadian Dental Care Plan, are billed directly.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-receipt"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-receipt"/></svg>
                   <h3>Electronic claims</h3>
                   <p>We submit claims and estimates electronically to most insurance companies for you.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-card"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-card"/></svg>
                   <h3>Payment options</h3>
                   <p>Debit, credit and cash. Ask us about larger treatments.</p>
                 </li>
@@ -324,46 +368,74 @@
       </div>
     </section>
 <!-- /shared:insurance -->
-
     <!-- 05 FAQs ============================================================= -->
     <section class="section_service-detail-faq background-color-secondary">
       <div class="padding-global">
         <div class="container-medium">
           <div class="padding-section-large">
             <div class="section-header_component is-center reveal">
-              <div class="text-style-tagline">Questions</div>
-              <h2 class="heading-style-h2">Check-up FAQs</h2>
+              <h2 class="heading-style-h2">Frequently Asked Questions About Preventative Dental Care in Dorchester, ON</h2>
             </div>
             <div class="spacer-large"></div>
             <div class="faq_list">
               <details class="faq_item" open>
-                <summary class="faq_question">How often should I have a check-up?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Most people come in every six to twelve months. We’ll recommend what’s right for you based on your teeth, gums and health history.</p></div>
+                <summary class="faq_question">How often should I schedule a dental check-up?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>The recommended frequency depends on your oral health, dental history and risk of developing dental problems. Many patients are advised to visit their dentist every six months, although some may need more frequent examinations. If you have a history of gum disease, recurring cavities or other ongoing concerns, your dentist may recommend a different schedule. Regular dental check-ups help monitor changes in your oral health and allow your dental team to recommend appropriate care.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Do you take X-rays at every visit?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>No. We take X-rays only when they help us check for problems we can’t see during the exam.</p></div>
+                <summary class="faq_question">What is the difference between a dental check-up and a professional dental cleaning?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>A dental check-up focuses on examining your teeth, gums, bite and oral tissues to assess your overall oral health. Your dentist may also recommend X-rays when clinically appropriate. A professional dental cleaning focuses on removing plaque and hardened tartar that regular brushing and flossing cannot eliminate completely. Both serve different purposes and are often scheduled during the same visit. Together, they form an important part of preventative dental care.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Can I book a cleaning online?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>If you’re already a patient, yes: online booking is open to existing patients for routine hygiene visits and emergencies. New patients, please <a href="/contact#contact-form">request an appointment</a> or call us at <a href="tel:+15192683351">519-268-3351</a>.</p></div>
+                <summary class="faq_question">Should I visit the dentist if my teeth do not hurt?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Yes. Tooth decay, early gum disease and other oral health concerns do not always cause noticeable discomfort in their initial stages. Waiting until something hurts may mean missing an opportunity to identify a concern earlier. Routine dental examinations allow your dentist to assess areas that may not be easy to evaluate at home. Even if your teeth feel healthy, maintaining regular dental check-ups can help you stay informed about your oral health.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Do you offer Friday appointments?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>We offer occasional Friday hygiene appointments from 8 a.m. to 1 p.m. Call reception to check availability.</p></div>
+                <summary class="faq_question">Are professional dental cleanings necessary if I brush and floss every day?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Yes. Brushing twice daily and cleaning between your teeth are essential, but plaque can still accumulate in difficult-to-reach areas. Over time, some plaque hardens into tartar, which cannot be removed through regular home cleaning. Professional dental cleanings help remove these deposits and allow your dental team to assess your gum health. The frequency of professional cleanings depends on your individual needs and the condition of your teeth and gums.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Is a check-up covered by the CDCP?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Cleanings and routine check-ups are among the preventive services the Canadian Dental Care Plan covers, subject to the plan’s frequency limits.</p></div>
+                <summary class="faq_question">What should I do between my regular dental appointments to maintain good oral health?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Consistent home care plays an important role in preventative dental care. Brush twice daily with fluoride toothpaste, floss or clean between your teeth every day, and limit frequent sugary snacks and drinks. Drinking water regularly and avoiding tobacco products can also support your oral health. If you notice bleeding gums, persistent bad breath, sensitivity or changes in your teeth, contact your dentist rather than waiting for your next routine dental check-up.</p></div>
               </details>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- 06 Related services ================================================= -->
-    <section class="section_service-detail-related">
+    <!-- 06 Closing call to action =========================================== -->
+    <section class="section_service-detail-closing">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="padding-section-large">
+            <div class="service-detail-closing_component reveal">
+              <div class="service-detail-closing_content">
+                <h2 class="heading-style-h2">Book Your Preventative Dental Check-up at Mill Pond Dental Care</h2>
+                <div class="text-rich-text">
+                  <p>Looking after your oral health does not have to wait until something feels wrong. Regular examinations and professional dental cleanings can help you understand the condition of your teeth and gums, identify potential concerns and make informed decisions about your dental care.</p>
+                  <p>At Mill Pond Dental Care, we encourage patients to make preventative dental care part of their regular health routine. Whether you are booking your next dental check-up, looking for a professional cleaning or seeking advice about maintaining healthy teeth and gums, our team is here to help you explore the care that suits your needs.</p>
+                  <p>If you are looking for preventative dental care in Dorchester, ON, contact Mill Pond Dental Care to schedule your appointment.</p>
+                </div>
+                <div class="button-group">
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                </div>
+              </div>
+              <div class="service-detail-closing_card">
+                <h3 class="heading-style-h5">Mill Pond Dental Care</h3>
+                <ul class="info-list_component">
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester, ON N0L 1G2, Canada</span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 07 Related services ================================================= -->
+    <section class="section_service-detail-related background-color-secondary">
       <div class="padding-global">
         <div class="container-large">
           <div class="padding-section-large">
@@ -371,35 +443,35 @@
               <div class="section-header_component">
                 <h2 class="heading-style-h2">Related services</h2>
               </div>
-              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="spacer-large"></div>
             <div class="service-card_list">
               <a href="/family-dentistry" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/hero-dentist-patient.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-child"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-family"/></svg></span>
                   <h3 class="heading-style-h4">Family Dentistry</h3>
-                  <p class="service-card_description">Check-ups, cleanings and fillings for kids, adults and seniors.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <p class="service-card_description">Dental care for children, teens, adults and seniors in one practice.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
-              <a href="/teeth-whitening" class="service-card_component reveal">
-                <div class="image-slot_component"><img src="/assets/stock/blog-whitening.jpg" alt="" class="image-cover" loading="lazy"></div>
+              <a href="/gum-care" class="service-card_component reveal">
+                <div class="image-slot_component"><img src="/assets/stock/dentist-with-patient.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth-sparkle"/></svg></span>
-                  <h3 class="heading-style-h4">Teeth Whitening</h3>
-                  <p class="service-card_description">Custom whitening trays for a brighter smile, safely.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-gum"/></svg></span>
+                  <h3 class="heading-style-h4">Gum Care</h3>
+                  <p class="service-card_description">Gum assessments and cleanings, with referral to a specialist when needed.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
-              <a href="/restorative-treatment" class="service-card_component reveal">
-                <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="" class="image-cover" loading="lazy"></div>
+              <a href="/prosthetics-and-appliances" class="service-card_component reveal">
+                <div class="image-slot_component"><img src="/assets/stock/dentist-with-patient.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-root"/></svg></span>
-                  <h3 class="heading-style-h4">Restorative Treatment</h3>
-                  <p class="service-card_description">Fillings, crowns, bridges and dentures to repair a broken or lost tooth.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-moon"/></svg></span>
+                  <h3 class="heading-style-h4">Dental Appliances &amp; Guards</h3>
+                  <p class="service-card_description">Night guards, sports mouthguards and other custom appliances.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
             </div>
@@ -407,7 +479,6 @@
         </div>
       </div>
     </section>
-
 <!-- shared:location (edit partials/location.html, then run tools/sync-shared.py) -->
     <section class="section_location" id="location">
       <div class="padding-global">
@@ -423,7 +494,7 @@
                   <caption class="hide">Office hours</caption>
                   <tbody>
                     <tr data-days="1 2 3 4"><th scope="row">Mon – Thu</th><td>8 a.m. – 5:30 p.m.</td></tr>
-                    <tr data-days="5"><th scope="row">Friday</th><td>Closed <span class="hours_note">· occasional hygiene</span></td></tr>
+                    <tr data-days="5"><th scope="row">Friday</th><td>Hygiene only, some weeks <span class="hours_note">· 8 a.m. – 1 p.m.</span></td></tr>
                     <tr data-days="6 0"><th scope="row">Sat – Sun</th><td>Closed</td></tr>
                   </tbody>
                 </table>
@@ -433,7 +504,7 @@
                   <p class="location_holiday">Hours may change around statutory holidays.</p>
                 </div>
                 <div>
-                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-pin"/></svg>Get directions</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
                 </div>
               </div>
               <div class="location_map reveal">
@@ -445,7 +516,6 @@
       </div>
     </section>
 <!-- /shared:location -->
-
 <!-- shared:contact-form (edit partials/contact-form.html, then run tools/sync-shared.py) -->
     <section class="section_contact-form background-color-secondary" id="contact-form">
       <div class="padding-global">
@@ -453,7 +523,6 @@
           <div class="padding-section-large">
             <div class="contact-form_component">
               <div class="contact-form_intro reveal">
-                <div class="text-style-tagline">Request an appointment</div>
                 <h2 class="heading-style-h2">Request an appointment or ask a question</h2>
                 <p class="text-size-medium text-style-muted">New patients, and anyone with a question, start here. Send us a note and our reception team will get back to you to book a time.</p>
                 <div class="contact-form_card">
@@ -467,7 +536,7 @@
                 <div class="contact-form_card is-mist">
                   <h3 class="heading-style-h5">Already a patient?</h3>
                   <p class="text-style-muted">Online booking is only for existing patients booking an emergency or a routine hygiene visit. For anything else, use this form or call <a href="tel:+15192683351">519-268-3351</a>.</p>
-                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
               <div class="contact-form_form-card reveal">
@@ -497,13 +566,17 @@
                       <span class="contact-form_error" id="c-phone-error" data-error-for="c-phone" hidden></span>
                     </div>
                     <div class="form_field-wrapper is-full">
-                      <label class="form_field-label" for="c-reason">How can we help?</label>
-                      <select class="form_input is-select-input" id="c-reason" name="reason">
+                      <label class="form_field-label" for="c-reason">How can we help? <span class="form_required" aria-hidden="true">*</span></label>
+                      <select class="form_input is-select-input" id="c-reason" name="reason" required aria-describedby="c-reason-error">
+                        <option value="" selected disabled>Choose one</option>
                         <option value="new-patient">Book a first visit (new patient)</option>
                         <option value="existing-patient">Book a visit (existing patient)</option>
+                        <option value="emergency">Toothache or dental emergency</option>
                         <option value="question">Ask a question</option>
                         <option value="other">Something else</option>
                       </select>
+                      <span class="contact-form_error" id="c-reason-error" data-error-for="c-reason" hidden></span>
+                      <p class="form_help-text" data-emergency-note hidden>For a toothache or other emergency, please call us at <a href="tel:+15192683351">519-268-3351</a> so we can see you as soon as possible.</p>
                     </div>
                     <div class="form_field-wrapper is-full">
                       <label class="form_field-label" for="c-msg">Message</label>
@@ -533,7 +606,7 @@
 
   </main>
 
-  <!-- Footer =============================================================== -->
+  <!-- 14 Footer ============================================================= -->
 <!-- shared:footer (edit partials/footer.html, then run tools/sync-shared.py) -->
   <footer class="footer_component">
     <div class="padding-global">
@@ -545,8 +618,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -560,19 +633,25 @@
               <a href="tel:+15192683351" class="footer_link">519-268-3351</a>
               <a href="mailto:reception@mpdental.ca" class="footer_link">reception@mpdental.ca</a>
             </address>
-            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 from 147 Google reviews. Read our reviews on Google">
+            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 on Google. Read our Google reviews">
               <span class="footer_reviews-g" aria-hidden="true">G</span>
-              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">147 Google reviews</span></span>
+              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
             <div class="footer_heading">Services</div>
             <ul class="footer_link-list">
               <li><a href="/dental-implants" class="footer_link">Dental Implants</a></li>
+              <li><a href="/same-day-crowns" class="footer_link">Same-Day CEREC Crowns</a></li>
+              <li><a href="/family-dentistry" class="footer_link">Family Dentistry</a></li>
+              <li><a href="/emergencies" class="footer_link">Emergency Dentistry</a></li>
+              <li><a href="/teeth-whitening" class="footer_link">Teeth Whitening</a></li>
+              <li><a href="/restorative-treatment" class="footer_link">Restorative Dentistry</a></li>
+              <li><a href="/services" class="footer_link">All services</a></li>
             </ul>
           </div>
           <div>
@@ -590,7 +669,7 @@
             <div class="footer_heading">Hours</div>
             <div class="footer_hours">
               <span>Mon–Thu</span><span>8 a.m. – 5:30 p.m.</span>
-              <span>Friday</span><span>Hygiene only, some weeks</span>
+              <span>Friday</span><span>Hygiene only, some weeks (8 a.m. – 1 p.m.)</span>
               <span>Sat–Sun</span><span>Closed</span>
             </div>
           </div>
@@ -605,13 +684,14 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
 </div>
 
+<!-- FAQPage schema: built from this page's visible FAQs. In Webflow, generate it from the same FAQ items -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -619,52 +699,47 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How often should I have a check-up?",
+      "name": "How often should I schedule a dental check-up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most people come in every six to twelve months. We’ll recommend what’s right for you based on your teeth, gums and health history."
+        "text": "The recommended frequency depends on your oral health, dental history and risk of developing dental problems. Many patients are advised to visit their dentist every six months, although some may need more frequent examinations. If you have a history of gum disease, recurring cavities or other ongoing concerns, your dentist may recommend a different schedule. Regular dental check-ups help monitor changes in your oral health and allow your dental team to recommend appropriate care."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you take X-rays at every visit?",
+      "name": "What is the difference between a dental check-up and a professional dental cleaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We take X-rays only when they help us check for problems we can’t see during the exam."
+        "text": "A dental check-up focuses on examining your teeth, gums, bite and oral tissues to assess your overall oral health. Your dentist may also recommend X-rays when clinically appropriate. A professional dental cleaning focuses on removing plaque and hardened tartar that regular brushing and flossing cannot eliminate completely. Both serve different purposes and are often scheduled during the same visit. Together, they form an important part of preventative dental care."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I book a cleaning online?",
+      "name": "Should I visit the dentist if my teeth do not hurt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you’re already a patient, yes: online booking is open to existing patients for routine hygiene visits and emergencies. New patients, please request an appointment through our contact page or call us at 519-268-3351."
+        "text": "Yes. Tooth decay, early gum disease and other oral health concerns do not always cause noticeable discomfort in their initial stages. Waiting until something hurts may mean missing an opportunity to identify a concern earlier. Routine dental examinations allow your dentist to assess areas that may not be easy to evaluate at home. Even if your teeth feel healthy, maintaining regular dental check-ups can help you stay informed about your oral health."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer Friday appointments?",
+      "name": "Are professional dental cleanings necessary if I brush and floss every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We offer occasional Friday hygiene appointments from 8 a.m. to 1 p.m. Call reception to check availability."
+        "text": "Yes. Brushing twice daily and cleaning between your teeth are essential, but plaque can still accumulate in difficult-to-reach areas. Over time, some plaque hardens into tartar, which cannot be removed through regular home cleaning. Professional dental cleanings help remove these deposits and allow your dental team to assess your gum health. The frequency of professional cleanings depends on your individual needs and the condition of your teeth and gums."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a check-up covered by the CDCP?",
+      "name": "What should I do between my regular dental appointments to maintain good oral health?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cleanings and routine check-ups are among the preventive services the Canadian Dental Care Plan covers, subject to the plan’s frequency limits."
+        "text": "Consistent home care plays an important role in preventative dental care. Brush twice daily with fluoride toothpaste, floss or clean between your teeth every day, and limit frequent sugary snacks and drinks. Drinking water regularly and avoiding tobacco products can also support your oral health. If you notice bleeding gums, persistent bad breath, sensitivity or changes in your teeth, contact your dentist rather than waiting for your next routine dental check-up."
       }
     }
   ]
 }
 </script>
-
-<!-- Elfsight Google Reviews | Mill Pond Dental Care (floating badge) -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-665d12a6-be28-4d23-929b-57d8323ce623"></div>
-
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>

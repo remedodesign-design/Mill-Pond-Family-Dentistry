@@ -199,7 +199,6 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--navbar-height) + 
 }
 .navbar_dropdown-list::before { content: ""; position: absolute; left: 0; right: 0; top: -0.875rem; height: 0.875rem; }
 .navbar_dropdown:hover .navbar_dropdown-list,
-.navbar_dropdown:focus-within .navbar_dropdown-list,
 .navbar_dropdown.is-open .navbar_dropdown-list { opacity: 1; visibility: visible; transform: none; }
 .navbar_dropdown:hover .navbar_dropdown-toggle svg,
 .navbar_dropdown.is-open .navbar_dropdown-toggle svg { transform: rotate(180deg); }
@@ -516,4 +515,11 @@ body.is-menu-open { overflow: hidden; }
   .emergency-strip_heading { font-size: 1.5rem; }
   .emergency-strip_lead { font-size: 1rem; }
   .emergency-strip_call { justify-self: stretch; }
+}
+
+/* Call-first pages (e.g. /emergencies): on the mobile bar, Call leads and the request form is secondary */
+@media screen and (max-width: 767px) {
+  .is-call-first .mobile-cta_component { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .is-call-first .mobile-cta_component a[href^="tel:"] { order: -1; background-color: var(--base-color-brand--deep); border-color: var(--base-color-brand--deep); color: var(--text-color--text-alternate); }
+  .is-call-first .mobile-cta_component a[href^="/contact"] { background-color: transparent; color: var(--base-color-brand--deep); }
 }

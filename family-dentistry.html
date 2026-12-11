@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Family Dentistry in Dorchester, ON | Mill Pond Dental Care</title>
-<meta name="description" content="Family dentistry for children, adults and seniors in Dorchester, Ontario. New patients welcome, CDCP accepted. Request an appointment or call 519-268-3351.">
+<meta name="description" content="Finding a dental practice that can accommodate the needs of your entire family makes looking after everyone’s oral health a little easier. From a…">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=2">
-<link rel="stylesheet" href="/css/service-detail.css">
-<link rel="stylesheet" href="/css/theme-client.css?v=17">
+<link rel="stylesheet" href="/css/components.css?v=4">
+<link rel="stylesheet" href="/css/service-detail.css?v=5">
+<link rel="stylesheet" href="/css/theme-client.css?v=24">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -67,13 +67,14 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
         <div class="ribbon_container">
           <a href="/hours#location" class="ribbon_item ribbon_address"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-pin"/></svg>4085 Hamilton Rd, Dorchester, ON N0L 1G2</a>
           <div class="ribbon_right">
-            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book online</a>
+            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book hygiene or emergency online</a>
             <a href="tel:+15192683351" class="ribbon_item ribbon_phone"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
             <div class="ribbon_social">
               <a href="https://www.facebook.com/millponddental" class="ribbon_social-link" aria-label="Mill Pond Dental Care on Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,18 +105,30 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
-              <div class="navbar_dropdown-list" id="dd-services">
-                <span class="navbar_dropdown-group">Featured</span>
-                <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
-                <span class="navbar_dropdown-link is-static">Same-Day CEREC Crowns</span>
-                <span class="navbar_dropdown-divider"></span>
-                <span class="navbar_dropdown-link is-static">Family Dentistry</span>
-                <span class="navbar_dropdown-link is-static">Check-ups &amp; Preventive Care</span>
-                <span class="navbar_dropdown-link is-static">Restorative Treatment</span>
-                <span class="navbar_dropdown-link is-static">Prosthetics &amp; Appliances</span>
-                <span class="navbar_dropdown-link is-static">Teeth Whitening</span>
-                <span class="navbar_dropdown-link is-static">Emergencies</span>
+              <button type="button" class="navbar_dropdown-toggle w--current" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="navbar_dropdown-list is-wide" id="dd-services">
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Featured</span>
+                  <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
+                  <a href="/same-day-crowns" class="navbar_dropdown-link">Same-Day CEREC Crowns</a>
+                  <span class="navbar_dropdown-group">General</span>
+                  <a href="/family-dentistry" class="navbar_dropdown-link w--current" aria-current="page">Family Dentistry</a>
+                  <a href="/preventative-care-dental-check" class="navbar_dropdown-link">Check-ups &amp; Preventive Care</a>
+                  <a href="/emergencies" class="navbar_dropdown-link">Emergency Dentistry</a>
+                  <a href="/gum-care" class="navbar_dropdown-link">Gum Care</a>
+                  <a href="/root-canal-therapy" class="navbar_dropdown-link">Root Canal Therapy</a>
+                  <a href="/laser-treatment" class="navbar_dropdown-link">Laser Treatment</a>
+                </div>
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Restorative</span>
+                  <a href="/restorative-treatment" class="navbar_dropdown-link">Restorative Dentistry</a>
+                  <a href="/dental-crowns-bridges" class="navbar_dropdown-link">Dental Crowns &amp; Bridges</a>
+                  <a href="/dentures" class="navbar_dropdown-link">Dentures</a>
+                  <a href="/prosthetics-and-appliances" class="navbar_dropdown-link">Dental Appliances &amp; Guards</a>
+                  <span class="navbar_dropdown-group">Cosmetic</span>
+                  <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
+                </div>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -124,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -132,23 +145,23 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link w--current">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
-          <a href="/dental-implants">Dental Implants</a><span>Same-Day CEREC Crowns</span><span>Family Dentistry</span><span>Check-ups &amp; Preventive Care</span><span>Restorative Treatment</span><span>Prosthetics &amp; Appliances</span><span>Teeth Whitening</span><span>Emergencies</span>
+          <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry" class="w--current" aria-current="page">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
       </details>
       <a href="/new-patients" class="navbar_drawer-link">New Patients</a>
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -157,9 +170,8 @@
 <!-- /shared:header -->
 
   <main class="main-wrapper" id="top">
-
+    <!-- built from content/docs/family.md by tools/build-service-pages.py: edit the doc copy there, not here -->
     <!-- 01 Service hero ===================================================== -->
-    <!-- CMS: Services collection item. Breadcrumb + H1 = Name; summary = Summary; image = Main image; quick facts = Fact 1–3 label/value -->
     <section class="section_service-detail-hero">
       <div class="padding-global">
         <div class="container-large">
@@ -173,94 +185,164 @@
             </nav>
             <div class="service-detail-hero_component">
               <div class="service-detail-hero_content">
-                <div class="text-style-tagline">A team approach to your family’s care</div>
-                <h1 class="heading-style-h1">Family Dentistry</h1>
-                <p class="text-size-large text-style-muted max-width-medium">One general dental practice for children, adults and seniors. We look after your family’s everyday dental care on Hamilton Road, and bring in our network of dental specialists when you need one.</p>
+                <h1 class="heading-style-h1">Family Dentistry in Dorchester, ON</h1>
+                <p class="text-size-large text-style-muted max-width-medium">Finding a dental practice that can accommodate the needs of your entire family makes looking after everyone’s oral health a little easier. From a child’s first dental visit to routine check-ups for adults and ongoing care for older family members, each stage of life brings different dental needs. Having a consistent dental team can help you keep track of these changing needs and make regular dental visits part of your family’s routine.</p>
                 <div class="button-group">
-                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                 </div>
               </div>
               <div class="service-detail-hero_image-wrapper">
-                <div class="image-slot_component"><img src="/assets/stock/hero-dentist-patient.jpg" alt="Dentist talking with a patient before a check-up" class="image-cover" loading="lazy">
+                <div class="image-slot_component"><img src="/assets/stock/hero-dentist-patient.jpg" alt="Dentist talking with a patient before a check-up" class="image-cover">
                 </div>
               </div>
             </div>
+<!-- kept-facts -->
             <ul class="service-detail-facts_list" aria-label="Quick facts">
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-family"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-family"/></svg></span>
                 <div><div class="service-detail-facts_label">Who it’s for</div><div class="service-detail-facts_value">Children, adults and seniors</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-clock"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-clock"/></svg></span>
                 <div><div class="service-detail-facts_label">First visit</div><div class="service-detail-facts_value">Adults 1.5 hours, plus a cleaning · under 18: 50 minutes</div></div>
               </li>
               <li class="service-detail-facts_item">
-                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall"><use href="#i-shield"/></svg></span>
+                <span class="icon-box_component is-small is-round"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-shield"/></svg></span>
                 <div><div class="service-detail-facts_label">Coverage</div><div class="service-detail-facts_value">CDCP accepted; claims sent electronically to most insurers</div></div>
               </li>
             </ul>
+<!-- /kept-facts -->
           </div>
         </div>
       </div>
     </section>
-
     <!-- 02 Body + sticky sidebar ============================================ -->
-    <!-- CMS: Body = rich text field (H2s, lists, figures). Sidebar card is a shared Component; "Other services" = Collection List of featured services -->
     <section class="section_service-detail-body">
       <div class="padding-global">
         <div class="container-large">
           <div class="padding-section-medium">
             <div class="service-detail-body_component">
               <div class="text-rich-text service-detail-body_rich-text">
-                <h2>What is family dentistry?</h2>
-                <p>Mill Pond Dental Care is a family-focused general dental practice. We offer services in all areas of dentistry for children, adults and seniors, so everyone in your household can see the same familiar team.</p>
-                <p>Think of your dentist as the team captain for your oral health. We look after your check-ups, cleanings and everyday treatment, and when you need more specialised care, we coordinate it through our network of dental specialists.</p>
-                <h2>Who is it for?</h2>
-                <p>Anyone looking for a regular dental home in Dorchester and Thames Centre, including:</p>
+                <p>Family dentistry focuses on maintaining oral health across different age groups. It includes preventive services, dental examinations, professional cleanings and recommendations tailored to each patient’s age, dental history and individual concerns.</p>
+                <p>At Mill Pond Dental Care, families in Dorchester can access dental care with an emphasis on prevention, patient education and long-term oral health. Whether you are arranging your child’s next dental appointment, looking after your own teeth or helping an older family member maintain a healthy smile, regular dental visits can make a meaningful difference.</p>
+                <h2>What Is Family Dentistry and Who Can Benefit From It?</h2>
+                <p>Family dentistry provides dental care for patients at different stages of life. Rather than focusing on a single age group, a family dentist considers the changing needs of children, teenagers, adults and older patients.</p>
+                <p>The type of care recommended depends on factors such as age, tooth development, oral hygiene habits and existing dental conditions.</p>
+                <p>Family dentistry may include:</p>
                 <ul>
-                  <li>Children, from their very first visit</li>
-                  <li>Teens and adults due for a check-up and cleaning</li>
-                  <li>Seniors, including care for dentures</li>
-                  <li>Families who would like appointments booked back to back</li>
-                  <li>Patients covered by the Canadian Dental Care Plan (CDCP)</li>
+                  <li><strong>Dental examinations:</strong> Routine assessments to monitor the condition of teeth, gums and other oral tissues.</li>
+                  <li><strong>Professional dental cleanings:</strong> Removal of plaque and tartar to support healthy teeth and gums.</li>
+                  <li><strong>Preventive treatments:</strong> Services such as fluoride applications and dental sealants when appropriate.</li>
+                  <li><strong>Cavity detection and treatment:</strong> Identifying tooth decay and discussing suitable restorative options.</li>
+                  <li><strong>Gum health monitoring:</strong> Assessing the gums for signs of inflammation and periodontal concerns.</li>
+                  <li><strong>Dental health education:</strong> Guidance on brushing, flossing, nutrition and age-appropriate oral hygiene.</li>
+                  <li><strong>Ongoing dental care:</strong> Monitoring changes in oral health and adjusting recommendations as needed.</li>
                 </ul>
-                <figure>
-                  <div>
-                    <div class="image-slot_component service-detail-body_figure"><img src="/assets/stock/blog-kids.jpg" alt="Child at a friendly dental visit" class="image-cover" loading="lazy">
-                    </div>
-                  </div>
-                  <figcaption>Our hygienists see patients of every age.</figcaption>
-                </figure>
-                <h2>Benefits</h2>
+                <p>The advantage of family dentistry is that patients can receive care that considers their individual requirements while maintaining continuity with a dental team familiar with their dental history.</p>
+                <h2>Why Should You Choose a Family Dentist in Dorchester, ON?</h2>
+                <p>Managing multiple dental appointments can become challenging when different family members visit different practices. Having a family dentist can make it easier to organize routine visits and maintain consistent dental care.</p>
+                <p>Here are some reasons families may benefit from choosing a family dental practice.</p>
+                <h3>Dental care for different age groups</h3>
+                <p>Children, teenagers, adults and seniors have different oral health requirements. A family dental practice can help address these changing needs through age-appropriate examinations, preventive recommendations and treatment planning.</p>
+                <h3>Consistent dental records</h3>
+                <p>Visiting the same practice allows your dental team to maintain records of previous examinations, treatments and changes in your oral health. This information can help inform future recommendations.</p>
+                <h3>Encouraging regular dental visits</h3>
+                <p>When dental appointments become part of the family’s routine, children can become more familiar with the dental environment. Regular visits also help adults stay on top of their oral health.</p>
+                <h3>Convenience for busy households</h3>
+                <p>Coordinating appointments through one dental practice may make scheduling easier, particularly for parents managing school, work and other family commitments.</p>
+                <h3>Personalized oral health guidance</h3>
+                <p>Every family member has different habits, concerns and dental needs. A family dentist can provide recommendations that reflect these differences rather than relying on the same approach for everyone.</p>
+                <h2>Family Dental Care for Children: Building Healthy Habits Early</h2>
+                <p>Children’s dental needs change considerably as they grow. From the appearance of their first teeth to the transition from primary teeth to permanent teeth, regular dental monitoring plays an important role in their oral development.</p>
+                <p>Early dental visits also give children an opportunity to become familiar with dental examinations and everyday oral health practices.</p>
+                <p>Family dental care for children may involve:</p>
                 <ul>
-                  <li><strong>One familiar team for every age.</strong> Book the whole family with people who already know your history.</li>
-                  <li><strong>Problems found early.</strong> Regular check-ups help us spot issues while they are small and easier to manage.</li>
-                  <li><strong>Oral cancer screening at every check-up.</strong> A quick, routine part of your exam.</li>
-                  <li><strong>Specialist care, coordinated for you.</strong> If you need a specialist, we arrange it and stay involved.</li>
-                  <li><strong>Clear costs before treatment.</strong> You’ll get a written estimate before any work begins.</li>
+                  <li>Monitoring the development and eruption of primary and permanent teeth.</li>
+                  <li>Checking for early signs of tooth decay.</li>
+                  <li>Assessing the condition of the gums and surrounding oral tissues.</li>
+                  <li>Discussing age-appropriate brushing and flossing techniques.</li>
+                  <li>Providing guidance on reducing frequent sugary snacks and drinks.</li>
+                  <li>Considering fluoride treatments and dental sealants when appropriate.</li>
+                  <li>Addressing concerns about thumb sucking, pacifier use and other oral habits.</li>
                 </ul>
+                <p>Parents can support their children’s oral health by supervising brushing, encouraging regular oral hygiene and arranging dental appointments as recommended.</p>
+                <p>The first dental visit is generally recommended by a child’s first birthday or within six months of the first tooth appearing. Starting early helps establish a foundation for ongoing dental care.</p>
+                <h2>Dental Care for Teenagers and Adults</h2>
+                <p>As children enter their teenage years, their dental needs continue to change. Permanent teeth are generally established, but lifestyle habits, dietary choices and oral hygiene routines can influence their long-term dental health.</p>
+                <p>Teenagers may need guidance on maintaining healthy teeth while managing school schedules, sports and changing eating habits. Orthodontic concerns, wisdom teeth development and plaque accumulation around crowded teeth may also require attention.</p>
+                <p>For adults, family dentistry focuses on maintaining existing teeth, monitoring gum health and addressing concerns that may develop over time.</p>
+                <p>Common areas of focus include:</p>
+                <ul>
+                  <li><strong>Preventing tooth decay:</strong> Regular examinations and good oral hygiene habits can help identify and manage cavities.</li>
+                  <li><strong>Maintaining gum health:</strong> Monitoring the gums helps identify signs of gingivitis and periodontal disease.</li>
+                  <li><strong>Managing tooth wear:</strong> Teeth grinding, clenching, and everyday wear may affect tooth structure and should be assessed when necessary.</li>
+                  <li><strong>Monitoring existing restorations:</strong> Fillings, crowns and other dental restorations may need periodic assessment for signs of wear or damage.</li>
+                  <li><strong>Addressing sensitivity:</strong> Tooth sensitivity can have several causes, including enamel wear, gum recession and tooth decay. A dental examination can help identify the underlying issue.</li>
+                </ul>
+                <p>Consistent dental check-ups allow adults to discuss changes in their oral health and explore appropriate treatment options.</p>
+                <h2>Family Dentistry for Seniors: Supporting Oral Health as You Age</h2>
+                <p>Oral health needs do not become less important with age. In fact, certain dental concerns may become more common as people get older.</p>
+                <p>Gum recession, dry mouth, tooth wear and existing dental restorations can all influence oral health in later years. Some medications may also reduce saliva production, which can contribute to dry mouth and increase the risk of tooth decay.</p>
+                <p>Family dental care for older adults may include:</p>
+                <ul>
+                  <li>Monitoring gum health and changes in the supporting structures of teeth.</li>
+                  <li>Assessing existing crowns, bridges, fillings and other restorations.</li>
+                  <li>Identifying tooth decay, including decay around existing dental work.</li>
+                  <li>Discussing dry mouth and its possible effects on oral health.</li>
+                  <li>Providing guidance on cleaning natural teeth and dental restorations.</li>
+                  <li>Reviewing oral hygiene routines and recommending suitable cleaning aids.</li>
+                </ul>
+                <p>Older adults who wear dentures or have difficulty maintaining their oral hygiene may also benefit from individualized dental advice.</p>
+                <p>Regular dental visits can help seniors address changing oral health needs and maintain comfort and function.</p>
+                <h2>How Often Should Your Family Visit the Dentist?</h2>
+                <p>The ideal frequency of dental appointments depends on each person’s oral health and risk factors. While many patients are advised to schedule a dental check-up approximately every six months, some may require more frequent monitoring.</p>
+                <p>For example:</p>
+                <ul>
+                  <li><strong>Children:</strong> Regular visits help monitor tooth development, identify cavities and reinforce healthy oral hygiene habits.</li>
+                  <li><strong>Teenagers:</strong> Dental examinations can help assess permanent teeth, gum health and developing wisdom teeth.</li>
+                  <li><strong>Adults:</strong> Routine appointments help monitor tooth decay, gum disease and existing dental work.</li>
+                  <li><strong>Seniors:</strong> More frequent assessments may be recommended depending on gum health, medications, restorations and other dental concerns.</li>
+                </ul>
+                <p>Your dentist can recommend an appropriate appointment schedule based on your family’s individual needs.</p>
+                <p>It is also important to arrange an appointment if someone in your family experiences persistent tooth sensitivity, bleeding gums, swelling, dental discomfort or a damaged tooth rather than waiting for a routine check-up.</p>
+                <h2>How Can Your Family Maintain Healthy Teeth Between Dental Visits?</h2>
+                <p>Good oral health starts with everyday habits. While professional dental examinations and cleanings are important, the care each family member provides at home also contributes to maintaining healthy teeth and gums.</p>
+                <p>A few habits worth encouraging include:</p>
+                <ul>
+                  <li>Brush twice daily for two minutes using fluoride toothpaste.</li>
+                  <li>Clean between the teeth daily using dental floss or suitable interdental cleaning aids.</li>
+                  <li>Encourage children to brush with supervision until they can clean their teeth effectively.</li>
+                  <li>Limit frequent consumption of sugary snacks, sweets and beverages.</li>
+                  <li>Drink water regularly throughout the day.</li>
+                  <li>Replace toothbrushes when their bristles become worn.</li>
+                  <li>Avoid tobacco products.</li>
+                  <li>Wear appropriate mouth protection during contact sports.</li>
+                  <li>Follow your dentist’s recommendations for individual oral health concerns.</li>
+                </ul>
+                <p>Making these habits part of your household routine can help children develop good oral hygiene practices while encouraging adults to remain consistent with their own dental care.</p>
               </div>
-
               <aside class="service-detail-sidebar_component" aria-label="Book this service">
                 <div class="service-detail-sidebar_card">
-                  <h2 class="heading-style-h4">Book a family visit</h2>
-                  <p class="text-size-small text-style-muted">New patients are always welcome. Ask about booking family members back to back.</p>
+                  <h2 class="heading-style-h4">Request an appointment</h2>
+                  <p class="text-size-small text-style-muted">New patients are always welcome. Send us a request and our team will help you arrange a time.</p>
                   <div class="service-detail-sidebar_buttons">
-                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                    <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
                   </div>
                   <ul class="info-list_component service-detail-sidebar_info">
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
-                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Thu 8 a.m. – 5:30 p.m.</span></li>
+                    <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester</span></li>
                   </ul>
-                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall"><use href="#i-check"/></svg></span>CDCP accepted</div>
+                  <div class="badge_component"><span class="badge_icon"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-check"/></svg></span>CDCP accepted</div>
                 </div>
                 <nav class="service-detail-sidebar_card is-secondary" aria-label="Other services">
                   <h2 class="heading-style-h6 text-style-allcaps text-style-muted">Other services</h2>
                   <ul class="service-detail-sidebar_links">
-                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
-                    <li><a href="/same-day-crowns" class="service-detail-sidebar_link">Same-Day CEREC Crowns<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/preventative-care-dental-check" class="service-detail-sidebar_link">Check-ups &amp; Preventive Care<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/emergencies" class="service-detail-sidebar_link">Emergency Dentistry<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/restorative-treatment" class="service-detail-sidebar_link">Restorative Dentistry<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+                    <li><a href="/dental-implants" class="service-detail-sidebar_link">Dental Implants<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
                   </ul>
                 </nav>
               </aside>
@@ -269,47 +351,7 @@
         </div>
       </div>
     </section>
-
-    <!-- 03 How it works ===================================================== -->
-    <!-- CMS: switch "Show steps"; Steps 1–4 title/text (plain fields) -->
-    <section class="section_service-detail-steps background-color-secondary">
-      <div class="padding-global">
-        <div class="container-large">
-          <div class="padding-section-large">
-            <div class="section-header_component reveal">
-              <div class="text-style-tagline">Step by step</div>
-              <h2 class="heading-style-h2">How a family visit works</h2>
-            </div>
-            <div class="spacer-large"></div>
-            <ol class="service-detail-steps_list">
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">1</span>
-                <h3 class="heading-style-h4">Request an appointment or call</h3>
-                <p>Send us a request online, or call reception and we’ll find a time together.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">2</span>
-                <h3 class="heading-style-h4">Exam and cleaning</h3>
-                <p>A full exam, any X-rays you need, a cleaning with one of our hygienists and an oral cancer screening.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">3</span>
-                <h3 class="heading-style-h4">Your plan, explained</h3>
-                <p>We walk you through your options and costs. Nothing starts until you’re comfortable.</p>
-              </li>
-              <li class="service-detail-steps_item reveal">
-                <span class="service-detail-steps_number" aria-hidden="true">4</span>
-                <h3 class="heading-style-h4">Regular check-ups</h3>
-                <p>Regular visits keep small problems small. We’ll suggest how often to come in based on your needs.</p>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 04 Cost & insurance ================================================= -->
-    <!-- Shared content block (same on every service); optional per-service line = CMS "Cost note" -->
 <!-- shared:insurance (edit partials/insurance.html, then run tools/sync-shared.py) -->
     <section class="section_insurance background-color-alternate" id="insurance">
       <span class="insurance_ripple" aria-hidden="true"></span>
@@ -320,21 +362,21 @@
               <div class="insurance_content reveal">
                 <h2 class="heading-style-h2">Coverage made simple</h2>
                 <p class="text-size-medium insurance_text">We accept the Canadian Dental Care Plan and work with most insurance companies. We don’t bill insurers directly, except for government plans, but we send your claims and estimates electronically on your behalf. After your exam you’ll get a written estimate before any work begins.</p>
-                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a></div>
+                <div><a href="#contact-form" class="button is-alternate is-icon">Contact us about your coverage<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
               </div>
               <ul class="insurance_list">
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-shield"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-shield"/></svg>
                   <h3>CDCP accepted</h3>
                   <p>Government plans, including the Canadian Dental Care Plan, are billed directly.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-receipt"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-receipt"/></svg>
                   <h3>Electronic claims</h3>
                   <p>We submit claims and estimates electronically to most insurance companies for you.</p>
                 </li>
                 <li class="insurance_item reveal">
-                  <svg class="icon-embed-small insurance_icon"><use href="#i-card"/></svg>
+                  <svg class="icon-embed-small insurance_icon" aria-hidden="true"><use href="#i-card"/></svg>
                   <h3>Payment options</h3>
                   <p>Debit, credit and cash. Ask us about larger treatments.</p>
                 </li>
@@ -345,52 +387,74 @@
       </div>
     </section>
 <!-- /shared:insurance -->
-
     <!-- 05 FAQs ============================================================= -->
-    <!-- CMS: FAQs collection (Question, Answer rich text, Service multi-reference), filtered by this service; 4–6 items -->
     <section class="section_service-detail-faq background-color-secondary">
       <div class="padding-global">
         <div class="container-medium">
           <div class="padding-section-large">
             <div class="section-header_component is-center reveal">
-              <div class="text-style-tagline">Questions</div>
-              <h2 class="heading-style-h2">Family dentistry FAQs</h2>
+              <h2 class="heading-style-h2">Frequently Asked Questions About Family Dentistry in Dorchester, ON</h2>
             </div>
             <div class="spacer-large"></div>
             <div class="faq_list">
               <details class="faq_item" open>
-                <summary class="faq_question">Do you see children?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Yes. We see patients of every age, from children to seniors. Ask us when to book your child’s first visit and we’ll help you plan it.</p></div>
+                <summary class="faq_question">At what age should my child have their first dental visit?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>A child’s first dental visit is generally recommended by their first birthday or within six months of their first tooth appearing. Early appointments allow the dentist to monitor tooth development, check for early signs of decay and provide parents with guidance on caring for their child’s teeth. These visits also help children become familiar with the dental environment, making routine dental care a more familiar part of growing up.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Can my whole family book at the same time?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Yes, we can book family members back to back. Call reception at <a href="tel:+15192683351">519-268-3351</a> and we’ll find times that work for everyone.</p></div>
+                <summary class="faq_question">Can my entire family visit the same dentist?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Yes. Family dentistry is designed to accommodate patients across different age groups. Children, teenagers, adults and older family members can receive dental assessments and recommendations based on their individual needs. Having a consistent dental practice can also make it easier to coordinate appointments and maintain dental records. Contact Mill Pond Dental Care to discuss your family’s dental care requirements and appointment arrangements.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">Do you accept the Canadian Dental Care Plan?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Yes. We accept the Canadian Dental Care Plan (CDCP), and government plans are billed directly. For private insurance, we send your claims and estimates electronically on your behalf.</p></div>
+                <summary class="faq_question">How often should children and adults have dental check-ups?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Many children and adults are advised to have dental examinations approximately every six months. However, the appropriate frequency depends on individual oral health, cavity risk, gum health and dental history. Children may need regular monitoring as their teeth develop, while adults with a history of gum disease or recurring cavities may benefit from more frequent visits. Your dentist can recommend a suitable schedule for each family member.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">What happens at a check-up?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>A full exam, any X-rays you need, a cleaning with one of our hygienists and an oral cancer screening. We’ll talk you through anything we find before planning next steps.</p></div>
+                <summary class="faq_question">What dental problems can family dentistry help prevent?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Preventive family dentistry focuses on identifying risk factors and helping reduce the likelihood of common dental concerns. Regular examinations, professional cleanings and appropriate preventive treatments can help manage the risk of tooth decay, gum disease and certain types of dental damage. Your dental team can also provide guidance on brushing, flossing and dietary habits to support better oral health between appointments.</p></div>
               </details>
               <details class="faq_item">
-                <summary class="faq_question">What if I need a specialist?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Your dentist will explain why, then coordinate your care through our network of dental specialists, so you’re never left to figure it out alone.</p></div>
-              </details>
-              <details class="faq_item">
-                <summary class="faq_question">When are you open?<svg class="icon-embed-xsmall faq_icon"><use href="#i-chevron"/></svg></summary>
-                <div class="text-rich-text is-small faq_answer"><p>Monday to Thursday, 8 a.m. to 5:30 p.m. We also offer occasional Friday hygiene appointments from 8 a.m. to 1 p.m.</p></div>
+                <summary class="faq_question">Why is it important to maintain regular dental visits as a family?<svg class="icon-embed-xsmall faq_icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                <div class="text-rich-text is-small faq_answer"><p>Regular dental visits help every family member stay informed about their oral health. Children benefit from monitoring as their teeth develop, adults can address changes in their teeth and gums, and seniors can receive guidance for age-related dental concerns. Making dental appointments a household routine can also encourage children to develop positive attitudes towards oral hygiene. A consistent family dentist can help monitor these changing needs over time.</p></div>
               </details>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- 06 Related services ================================================= -->
-    <!-- CMS: "Related services" multi-reference to Services (3 items), rendered with the service-card component -->
-    <section class="section_service-detail-related">
+    <!-- 06 Closing call to action =========================================== -->
+    <section class="section_service-detail-closing">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="padding-section-large">
+            <div class="service-detail-closing_component reveal">
+              <div class="service-detail-closing_content">
+                <h2 class="heading-style-h2">Schedule Your Family Dental Appointment at Mill Pond Dental Care</h2>
+                <div class="text-rich-text">
+                  <p>Looking after your family’s oral health is an ongoing responsibility, and having a dental team you can return to makes that process easier. From children’s developing teeth to the changing needs of adults and seniors, regular dental examinations help your family stay informed and make appropriate decisions about dental care.</p>
+                  <p>At Mill Pond Dental Care, we welcome families looking to make dental health a regular part of their routine. Whether you need a routine dental examination, professional cleaning or guidance about maintaining healthy teeth and gums, our team can help you explore your dental care needs.</p>
+                  <p>If you are looking for family dentistry in Dorchester, ON, contact Mill Pond Dental Care to arrange an appointment.</p>
+                </div>
+                <div class="button-group">
+                  <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                  <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                </div>
+              </div>
+              <div class="service-detail-closing_card">
+                <h3 class="heading-style-h5">Mill Pond Dental Care</h3>
+                <ul class="info-list_component">
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-pin"/></svg><span>4085 Hamilton Rd, Dorchester, ON N0L 1G2, Canada</span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>Phone:</strong> <a href="tel:+15192683351">519-268-3351</a></span></li>
+                  <li class="info-list_item"><svg class="icon-embed-xsmall info-list_icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email:</strong> <a href="mailto:reception@mpdental.ca">reception@mpdental.ca</a></span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 07 Related services ================================================= -->
+    <section class="section_service-detail-related background-color-secondary">
       <div class="padding-global">
         <div class="container-large">
           <div class="padding-section-large">
@@ -398,35 +462,35 @@
               <div class="section-header_component">
                 <h2 class="heading-style-h2">Related services</h2>
               </div>
-              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="/services" class="button is-secondary is-icon">All services<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="spacer-large"></div>
             <div class="service-card_list">
               <a href="/preventative-care-dental-check" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/why-patient-smiling.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth"/></svg></span>
                   <h3 class="heading-style-h4">Check-ups &amp; Preventive Care</h3>
-                  <p class="service-card_description">Hygiene visits and regular exams to keep teeth and gums healthy.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <p class="service-card_description">Exams, professional cleanings and oral cancer screening.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                </div>
+              </a>
+              <a href="/emergencies" class="service-card_component reveal">
+                <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="" class="image-cover" loading="lazy"></div>
+                <div class="service-card_content">
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth-shield"/></svg></span>
+                  <h3 class="heading-style-h4">Emergency Dentistry</h3>
+                  <p class="service-card_description">Prompt attention for toothaches, broken teeth and other urgent problems.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
               <a href="/restorative-treatment" class="service-card_component reveal">
                 <div class="image-slot_component"><img src="/assets/stock/patient-in-chair.jpg" alt="" class="image-cover" loading="lazy"></div>
                 <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-root"/></svg></span>
-                  <h3 class="heading-style-h4">Restorative Treatment</h3>
-                  <p class="service-card_description">Fillings, crowns, bridges and dentures to repair a broken or lost tooth.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
-                </div>
-              </a>
-              <a href="/emergencies" class="service-card_component reveal">
-                <div class="image-slot_component"><img src="/assets/stock/dentist-with-patient.jpg" alt="" class="image-cover" loading="lazy"></div>
-                <div class="service-card_content">
-                  <span class="service-card_icon"><svg class="icon-embed-xsmall"><use href="#i-tooth-shield"/></svg></span>
-                  <h3 class="heading-style-h4">Emergency Care</h3>
-                  <p class="service-card_description">Help when a dental problem can’t wait, including after-hours advice.</p>
-                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></span>
+                  <span class="service-card_icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-tooth-outline"/></svg></span>
+                  <h3 class="heading-style-h4">Restorative Dentistry</h3>
+                  <p class="service-card_description">Fillings, crowns, bridges and dentures to repair teeth.</p>
+                  <span class="service-card_link">Learn more <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                 </div>
               </a>
             </div>
@@ -434,7 +498,6 @@
         </div>
       </div>
     </section>
-
 <!-- shared:location (edit partials/location.html, then run tools/sync-shared.py) -->
     <section class="section_location" id="location">
       <div class="padding-global">
@@ -450,7 +513,7 @@
                   <caption class="hide">Office hours</caption>
                   <tbody>
                     <tr data-days="1 2 3 4"><th scope="row">Mon – Thu</th><td>8 a.m. – 5:30 p.m.</td></tr>
-                    <tr data-days="5"><th scope="row">Friday</th><td>Closed <span class="hours_note">· occasional hygiene</span></td></tr>
+                    <tr data-days="5"><th scope="row">Friday</th><td>Hygiene only, some weeks <span class="hours_note">· 8 a.m. – 1 p.m.</span></td></tr>
                     <tr data-days="6 0"><th scope="row">Sat – Sun</th><td>Closed</td></tr>
                   </tbody>
                 </table>
@@ -460,7 +523,7 @@
                   <p class="location_holiday">Hours may change around statutory holidays.</p>
                 </div>
                 <div>
-                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-pin"/></svg>Get directions</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=4085+Hamilton+Rd,+Dorchester,+ON+N0L+1G2" class="button is-icon" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
                 </div>
               </div>
               <div class="location_map reveal">
@@ -472,7 +535,6 @@
       </div>
     </section>
 <!-- /shared:location -->
-
 <!-- shared:contact-form (edit partials/contact-form.html, then run tools/sync-shared.py) -->
     <section class="section_contact-form background-color-secondary" id="contact-form">
       <div class="padding-global">
@@ -480,7 +542,6 @@
           <div class="padding-section-large">
             <div class="contact-form_component">
               <div class="contact-form_intro reveal">
-                <div class="text-style-tagline">Request an appointment</div>
                 <h2 class="heading-style-h2">Request an appointment or ask a question</h2>
                 <p class="text-size-medium text-style-muted">New patients, and anyone with a question, start here. Send us a note and our reception team will get back to you to book a time.</p>
                 <div class="contact-form_card">
@@ -494,7 +555,7 @@
                 <div class="contact-form_card is-mist">
                   <h3 class="heading-style-h5">Already a patient?</h3>
                   <p class="text-style-muted">Online booking is only for existing patients booking an emergency or a routine hygiene visit. For anything else, use this form or call <a href="tel:+15192683351">519-268-3351</a>.</p>
-                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+                  <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="contact-form_link" target="_blank" rel="noopener">Existing patients: book online<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                 </div>
               </div>
               <div class="contact-form_form-card reveal">
@@ -524,13 +585,17 @@
                       <span class="contact-form_error" id="c-phone-error" data-error-for="c-phone" hidden></span>
                     </div>
                     <div class="form_field-wrapper is-full">
-                      <label class="form_field-label" for="c-reason">How can we help?</label>
-                      <select class="form_input is-select-input" id="c-reason" name="reason">
+                      <label class="form_field-label" for="c-reason">How can we help? <span class="form_required" aria-hidden="true">*</span></label>
+                      <select class="form_input is-select-input" id="c-reason" name="reason" required aria-describedby="c-reason-error">
+                        <option value="" selected disabled>Choose one</option>
                         <option value="new-patient">Book a first visit (new patient)</option>
                         <option value="existing-patient">Book a visit (existing patient)</option>
+                        <option value="emergency">Toothache or dental emergency</option>
                         <option value="question">Ask a question</option>
                         <option value="other">Something else</option>
                       </select>
+                      <span class="contact-form_error" id="c-reason-error" data-error-for="c-reason" hidden></span>
+                      <p class="form_help-text" data-emergency-note hidden>For a toothache or other emergency, please call us at <a href="tel:+15192683351">519-268-3351</a> so we can see you as soon as possible.</p>
                     </div>
                     <div class="form_field-wrapper is-full">
                       <label class="form_field-label" for="c-msg">Message</label>
@@ -572,8 +637,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -587,19 +652,25 @@
               <a href="tel:+15192683351" class="footer_link">519-268-3351</a>
               <a href="mailto:reception@mpdental.ca" class="footer_link">reception@mpdental.ca</a>
             </address>
-            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 from 147 Google reviews. Read our reviews on Google">
+            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 on Google. Read our Google reviews">
               <span class="footer_reviews-g" aria-hidden="true">G</span>
-              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">147 Google reviews</span></span>
+              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
             <div class="footer_heading">Services</div>
             <ul class="footer_link-list">
               <li><a href="/dental-implants" class="footer_link">Dental Implants</a></li>
+              <li><a href="/same-day-crowns" class="footer_link">Same-Day CEREC Crowns</a></li>
+              <li><a href="/family-dentistry" class="footer_link">Family Dentistry</a></li>
+              <li><a href="/emergencies" class="footer_link">Emergency Dentistry</a></li>
+              <li><a href="/teeth-whitening" class="footer_link">Teeth Whitening</a></li>
+              <li><a href="/restorative-treatment" class="footer_link">Restorative Dentistry</a></li>
+              <li><a href="/services" class="footer_link">All services</a></li>
             </ul>
           </div>
           <div>
@@ -617,7 +688,7 @@
             <div class="footer_heading">Hours</div>
             <div class="footer_hours">
               <span>Mon–Thu</span><span>8 a.m. – 5:30 p.m.</span>
-              <span>Friday</span><span>Hygiene only, some weeks</span>
+              <span>Friday</span><span>Hygiene only, some weeks (8 a.m. – 1 p.m.)</span>
               <span>Sat–Sun</span><span>Closed</span>
             </div>
           </div>
@@ -632,30 +703,62 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
 </div>
 
-
-<!-- FAQPage schema: in Webflow, generate from the FAQs collection items linked to this service (placeholder text left out) -->
+<!-- FAQPage schema: built from this page's visible FAQs. In Webflow, generate it from the same FAQ items -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Do you see children?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We see patients of every age, from children to seniors." } },
-    { "@type": "Question", "name": "Can my whole family book at the same time?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we can book family members back to back. Call reception at 519-268-3351 and we’ll find times that work for everyone." } },
-    { "@type": "Question", "name": "Do you accept the Canadian Dental Care Plan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We accept the Canadian Dental Care Plan (CDCP), and government plans are billed directly. For private insurance, we send your claims and estimates electronically on your behalf." } },
-    { "@type": "Question", "name": "What happens at a check-up?", "acceptedAnswer": { "@type": "Answer", "text": "A full exam, any X-rays you need, a cleaning with one of our hygienists and an oral cancer screening. We’ll talk you through anything we find before planning next steps." } },
-    { "@type": "Question", "name": "What if I need a specialist?", "acceptedAnswer": { "@type": "Answer", "text": "Your dentist will explain why, then coordinate your care through our network of dental specialists, so you’re never left to figure it out alone." } },
-    { "@type": "Question", "name": "When are you open?", "acceptedAnswer": { "@type": "Answer", "text": "Monday to Thursday, 8 a.m. to 5:30 p.m. We also offer occasional Friday hygiene appointments from 8 a.m. to 1 p.m." } }
+    {
+      "@type": "Question",
+      "name": "At what age should my child have their first dental visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A child’s first dental visit is generally recommended by their first birthday or within six months of their first tooth appearing. Early appointments allow the dentist to monitor tooth development, check for early signs of decay and provide parents with guidance on caring for their child’s teeth. These visits also help children become familiar with the dental environment, making routine dental care a more familiar part of growing up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my entire family visit the same dentist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Family dentistry is designed to accommodate patients across different age groups. Children, teenagers, adults and older family members can receive dental assessments and recommendations based on their individual needs. Having a consistent dental practice can also make it easier to coordinate appointments and maintain dental records. Contact Mill Pond Dental Care to discuss your family’s dental care requirements and appointment arrangements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should children and adults have dental check-ups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many children and adults are advised to have dental examinations approximately every six months. However, the appropriate frequency depends on individual oral health, cavity risk, gum health and dental history. Children may need regular monitoring as their teeth develop, while adults with a history of gum disease or recurring cavities may benefit from more frequent visits. Your dentist can recommend a suitable schedule for each family member."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What dental problems can family dentistry help prevent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Preventive family dentistry focuses on identifying risk factors and helping reduce the likelihood of common dental concerns. Regular examinations, professional cleanings and appropriate preventive treatments can help manage the risk of tooth decay, gum disease and certain types of dental damage. Your dental team can also provide guidance on brushing, flossing and dietary habits to support better oral health between appointments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is it important to maintain regular dental visits as a family?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regular dental visits help every family member stay informed about their oral health. Children benefit from monitoring as their teeth develop, adults can address changes in their teeth and gums, and seniors can receive guidance for age-related dental concerns. Making dental appointments a household routine can also encourage children to develop positive attitudes towards oral hygiene. A consistent family dentist can help monitor these changing needs over time."
+      }
+    }
   ]
 }
 </script>
-
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>
