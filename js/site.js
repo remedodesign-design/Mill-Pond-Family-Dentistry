@@ -27,6 +27,22 @@
     if (!btn) return;
     btn.addEventListener('click', () => { const open = dd.classList.toggle('is-open'); btn.setAttribute('aria-expanded', open); });
     dd.addEventListener('focusout', e => { if (!dd.contains(e.relatedTarget)) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); } });
+    dd.addEventListener('keydown', e => { if (e.key === 'Escape' && dd.classList.contains('is-open')) { dd.classList.remove('is-open'); btn.setAttribute('aria-expanded', false); btn.focus(); } });
+    dd.addEventListener('mouseleave', () => dd.classList.remove('is-dismissed'));
+  });
+  // Escape also hides a menu opened by hovering (WCAG 1.4.13); it stays hidden until the pointer leaves
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    $$('.navbar_dropdown').forEach(dd => { if (dd.matches(':hover')) dd.classList.add('is-dismissed'); });
+  });
+
+  /* Home trust strip: pause / play the looping marquee (WCAG 2.2.2) ------ */
+  $$('[data-marquee-toggle]').forEach(b => {
+    const strip = $('.home-trust_marquee', b.closest('section'));
+    b.addEventListener('click', () => {
+      const paused = strip.classList.toggle('is-paused');
+      b.setAttribute('aria-pressed', paused);
+    });
   });
 
   /* Mobile drawer -------------------------------------------------------- */
@@ -58,6 +74,7 @@
     const messageFor = f => {
       const v = f.validity, name = $(`label[for="${f.id}"]`, form)?.textContent.replace('*', '').trim() || 'This field';
       if (f.type === 'checkbox') return v.valueMissing ? 'Please tick the box so we can contact you about your appointment.' : '';
+      if (f.tagName === 'SELECT') return v.valueMissing ? 'Please choose what you need help with.' : '';
       if (v.valueMissing) return `Please enter your ${name.toLowerCase()}.`;
       if (v.typeMismatch) return 'Please enter a valid email address, like name@example.com.';
       if (v.patternMismatch) return 'Please enter a phone number with area code, like 519-555-0123.';
@@ -70,6 +87,9 @@
       if (err) { err.textContent = msg; err.hidden = !msg; }
       return !msg;
     };
+    /* Emergency reason: point to the phone instead of the one-business-day form reply */
+    const reason = $('#c-reason', form), note = $('[data-emergency-note]', form);
+    if (reason && note) reason.addEventListener('change', () => { note.hidden = reason.value !== 'emergency'; });
     fields.forEach(f => {
       f.addEventListener('blur', () => { if (f.hasAttribute('aria-invalid')) check(f); });
       f.addEventListener(f.type === 'checkbox' ? 'change' : 'input', () => { if (f.getAttribute('aria-invalid') === 'true') check(f); });

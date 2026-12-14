@@ -113,7 +113,7 @@ a.team-card_link:hover .team-card_more svg { transform: translateX(0.25rem); }
 .team-dentist_facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0.5rem 0; padding: 0; list-style: none; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border); }
 .team-dentist_facts li { display: flex; flex-direction: column; gap: 0.25rem; margin: 0; padding: 1.25rem 1rem 1.25rem 0; }
 .team-dentist_facts li + li { padding-left: 1.25rem; border-left: 1px solid var(--card-border); }
-.team-dentist_facts strong { font-family: var(--font--heading); font-weight: 500; font-size: 1.75rem; line-height: 1; color: var(--base-color-brand--deep); }
+.team-dentist_facts strong { font-family: var(--font--heading); font-weight: 500; font-size: clamp(1.125rem, 0.5rem + 1.6vw, 1.75rem); line-height: 1; color: var(--base-color-brand--deep); }
 .team-dentist_facts span { font-size: 0.875rem; color: var(--text-color--text-secondary); }
 .team-dentist_founder { font-size: 0.9375rem; color: var(--text-color--text-secondary); }
 
@@ -160,4 +160,11 @@ a.team-member_item:hover .team-member_arrow { transform: translateX(0.25rem); }
   .team-dentist_facts li + li { padding-left: 0.75rem; }
   .team-dentist_facts strong { font-size: 1.125rem; }
   .team-dentist_facts span { font-size: 0.8125rem; }
+}
+
+/* Tablet (768–991px): the photo column leaves the facts narrow, so "Komoka" overflowed (responsive audit, 8 Dec) */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .team-dentist_facts li { padding-right: 0.5rem; }
+  .team-dentist_facts li + li { padding-left: 0.75rem; }
+  .team-dentist_facts strong { font-size: 1.125rem; }
 }

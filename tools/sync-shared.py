@@ -15,10 +15,13 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SITE_JS = 4
 CORE = ["home", "about", "our-team", "services", "family-dentistry", "contact"]
 # Pages added for the beta (22 Nov 2026). They get location / contact form only where they have markers.
 EXTRA = ["preventative-care-dental-check", "restorative-treatment", "dental-implants", "same-day-crowns",
-         "prosthetics-and-appliances", "teeth-whitening", "emergencies", "canadiandentalcareplan", "hours", "new-patients",
+         "prosthetics-and-appliances", "teeth-whitening", "emergencies",
+         # Built from the client's content docs (8 Dec 2026)
+         "gum-care", "root-canal-therapy", "laser-treatment", "dental-crowns-bridges", "dentures", "canadiandentalcareplan", "hours", "new-patients",
          "blog", "post/teeth-whitening-a-safe-and-effective-way-to-brighten-your-smile",
          "post/canadian-dental-care-plan-what-it-covers-and-how-to-apply", "post/your-childs-first-dental-visit",
          "dr-steven-machardy", "samantha-brown", "arwa-ali", "cynthia-lope", "jessica-wilton", "heather-brulotte", "myranda-deml",
@@ -88,8 +91,9 @@ def sync(page):
 
     # One shared script; keep JSON-LD and any other typed scripts.
     html = re.sub(r"\n<script>\n\(\(\) => \{.*?\}\)\(\);\n</script>", "", html, flags=re.S)
-    if 'src="/js/site.js"' not in html:
-        html = html.replace("</body>", '<script src="/js/site.js" defer></script>\n</body>', 1)
+    # Exactly one site.js, versioned (bump SITE_JS when js/site.js changes so browsers refetch it)
+    html = re.sub(r'\n?<script src="/js/site\.js(\?v=\d+)?" defer></script>', "", html)
+    html = html.replace("</body>", f'<script src="/js/site.js?v={SITE_JS}" defer></script>\n</body>', 1)
     path.write_text(html, encoding="utf-8", newline="\n")
     print(f"synced {path.relative_to(ROOT)}")
 

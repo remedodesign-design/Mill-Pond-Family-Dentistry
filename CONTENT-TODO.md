@@ -28,14 +28,19 @@ Generic copy is in place so the pages read as finished. Each line below is still
 
 | Where | Generic copy now | Needs | From |
 |---|---|---|---|
-| Gum Care | "Cleanings, checks and treatment to keep your gums healthy…" | Client asked for "gum specialist". "Specialist" is a regulated title in Ontario, so we need the provider's credentials before using it | Client |
-| Root Canal | "Treats an infected or damaged tooth so you can keep it." | Final description | Content team |
-| Facial Rejuvenation / Smile Makeover | Removed (18 Nov: no cosmetic work other than whitening) | Nothing | Done |
+| Gum Care | Built from the client's "Gum Specialist" doc, titled "Gum Care". Client email 8 Dec: they refer patients to a gum specialist, so the page now says assessments and cleanings are done here and specialist treatment is referred | Confirm the hygienists do scaling and root planing in-house (the doc describes it) | Client |
+| Root Canal | Built from the client's doc. Client email 8 Dec: root canals are referred to a specialist, so the page says the dentist assesses the tooth here and refers for treatment | Confirm whether the crown after a referred root canal is done here (not stated on the page yet) | Client |
+| Invisalign, Smile Makeover, Veneers, Facial Rejuvenation, IV Sedation | Not offered (client email, 8 Dec 2026). Pages removed; /invisalign redirects to /services. The docs stay in content/docs/ for reference only | Nothing (veneers was not named in the email; removed per the earlier "whitening is the only cosmetic service" rule) | Done |
+| Wisdom tooth extractions | Referred to an oral surgeon (client email, 8 Dec). No page claims they are done in-house | Nothing | Done |
 | Same-Day CEREC Crowns | Stock treatment-room photo on the home and Services cards | A photo of their CEREC unit or a crown being fitted; a CEREC service page | Client |
-| Night guards | In the home icon row and "Also offered" | Confirm offered (taken from the client's reference image) | Client |
-| Insurance band: Direct billing | "Direct billing" (shared band on Home, Services, Service detail) | Confirm they direct bill | Client |
+| Night guards | In the home icon row and "Also offered" | Nothing: client confirmed Prosthetics and Appliances (8 Dec) | Done |
+| Insurance band | Says no direct billing except government plans (e.g. CDCP); claims and estimates sent electronically (client, 9 Nov) | Nothing | Done |
 
-## Service detail (`family-dentistry.html`, Family Dentistry example)
+## Service pages (built from the client's docs)
+
+All 17 service pages, About, New Patients and CDCP use the client's content docs (`content/docs/*.md`, exported 8 Dec 2026). Service pages are generated: edit the doc copy in `content/docs/`, then run `python tools/build-service-pages.py && python tools/sync-shared.py`. `python tools/check-doc-coverage.py` confirms every doc sentence is on its page. Blog 1 doc was empty.
+
+## Service detail (older notes, `family-dentistry.html`)
 
 | Where | Generic copy now | Needs | From |
 |---|---|---|---|
@@ -55,7 +60,7 @@ Generic copy is in place so the pages read as finished. Each line below is still
 
 | Item | Status | From |
 |---|---|---|
-| Xact online booking URL | All "Book" buttons go to the contact form for now | Client |
+| Online booking URL | Used only in "Existing patients" links; all main buttons go to the contact form (client rule, 24 Nov) | Done |
 | Privacy policy and accessibility pages | Footer links go to `#` | Content team |
 | Photos | Stock and current-site photos are temporary. See `assets/stock/CREDITS.md`. The Wix stock photos must be replaced before launch | Client (photo shoot) |
 | Permission to reuse current-site team photos | Dr. MacHardy, Dr. Kiddie, dental assistants | Client |
@@ -67,7 +72,7 @@ Generic copy is in place so the pages read as finished. Each line below is still
 | Item | Status | From |
 |---|---|---|
 | Hero family photos (home and home-v2) | Unsplash images hotlinked for the draft. Swap for a real Mill Pond family photo (or download + credit the chosen stock) | Client / photo shoot |
-| CEREC crowns and night guards (home-v2 icon row) | Taken from the client's reference image. Confirm the practice offers both | Client |
+| CEREC crowns and night guards (home-v2 icon row) | Client confirmed both (8 Dec) | Done |
 | Reception photo (home-v2 welcome section) | Wix stock, must be replaced before launch | Client (photo shoot) |
 | Other pages | Still on Barlow and the old colours. Load `css/theme-client.css` on them once the client signs off on the home page | Remedo |
 
@@ -79,7 +84,7 @@ Generic copy is in place so the pages read as finished. Each line below is still
 | Google Reviews | Elfsight floating badge (always on screen) on both home designs; offered the client a full section / footer reviews as an option. In the Elfsight dashboard: badge is set to desktop only and appears after 50 px of scroll, so change to all devices + show immediately, and lift it above the mobile Book/Call bar. Add to the other pages once approved | Remedo |
 | Links still pointing to `#` | Privacy policy and Accessibility (footer + form consent). "Read our Google reviews" now opens the Google listing. Client told this is a first draft; full pages after design approval | Content team |
 | Links pointing to a stand-in page | Service links already use the preserved old URLs (`/teeth-whitening`, `/emergencies`…), served by temporary rewrites until each page is built; see URL-MAP.md. Two blog cards still go to `#blog` | Remedo (in development) |
-| Dr. Kiddie (retired) | The client said she has retired, but on our request she is shown again as Founder: team cards on both home pages and the Team page, and named in the 1982 story and About timeline. Confirm with the client | Client |
+| Dr. Kiddie (retired) | Client (18 Nov): keep a brief mention as founder, not as an active provider. She appears in the 1982 story, About timeline and one line on the Team page | Done |
 
 ## Online booking (18 Nov)
 

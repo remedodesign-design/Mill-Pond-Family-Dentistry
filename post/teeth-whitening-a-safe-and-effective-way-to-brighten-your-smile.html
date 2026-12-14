@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/css/client-first.css">
-<link rel="stylesheet" href="/css/components.css?v=2">
-<link rel="stylesheet" href="/css/theme-client.css?v=17">
+<link rel="stylesheet" href="/css/components.css?v=4">
+<link rel="stylesheet" href="/css/theme-client.css?v=24">
 <link rel="stylesheet" href="/css/pages.css?v=3">
 <link rel="icon" href="/assets/logo/01-tooth-icon-white-highlight.png">
 <script>document.documentElement.classList.add('js');</script>
@@ -67,13 +67,14 @@
 
   <!-- 01 Header ============================================================ -->
 <!-- shared:header (edit partials/header.html, then run tools/sync-shared.py) -->
+  <a href="#top" class="skip-link">Skip to main content</a>
   <div class="ribbon_component">
     <div class="padding-global">
       <div class="container-large">
         <div class="ribbon_container">
           <a href="/hours#location" class="ribbon_item ribbon_address"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-pin"/></svg>4085 Hamilton Rd, Dorchester, ON N0L 1G2</a>
           <div class="ribbon_right">
-            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book online</a>
+            <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="ribbon_item ribbon_book" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-cal"/></svg>Existing patients: book hygiene or emergency online</a>
             <a href="tel:+15192683351" class="ribbon_item ribbon_phone"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
             <div class="ribbon_social">
               <a href="https://www.facebook.com/millponddental" class="ribbon_social-link" aria-label="Mill Pond Dental Care on Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
@@ -95,7 +96,7 @@
           <nav class="navbar_menu" aria-label="Main">
             <a href="/" class="navbar_link">Home</a>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-about">About <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
               <div class="navbar_dropdown-list" id="dd-about">
                 <a href="/about" class="navbar_dropdown-link">About the practice</a>
                 <a href="/our-team" class="navbar_dropdown-link">Our Team</a>
@@ -104,18 +105,30 @@
               </div>
             </div>
             <div class="navbar_dropdown">
-              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall"><use href="#i-chevron"/></svg></button>
-              <div class="navbar_dropdown-list" id="dd-services">
-                <span class="navbar_dropdown-group">Featured</span>
-                <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
-                <span class="navbar_dropdown-link is-static">Same-Day CEREC Crowns</span>
-                <span class="navbar_dropdown-divider"></span>
-                <span class="navbar_dropdown-link is-static">Family Dentistry</span>
-                <span class="navbar_dropdown-link is-static">Check-ups &amp; Preventive Care</span>
-                <span class="navbar_dropdown-link is-static">Restorative Treatment</span>
-                <span class="navbar_dropdown-link is-static">Prosthetics &amp; Appliances</span>
-                <span class="navbar_dropdown-link is-static">Teeth Whitening</span>
-                <span class="navbar_dropdown-link is-static">Emergencies</span>
+              <button type="button" class="navbar_dropdown-toggle" aria-expanded="false" aria-controls="dd-services">Services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              <div class="navbar_dropdown-list is-wide" id="dd-services">
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Featured</span>
+                  <a href="/dental-implants" class="navbar_dropdown-link">Dental Implants</a>
+                  <a href="/same-day-crowns" class="navbar_dropdown-link">Same-Day CEREC Crowns</a>
+                  <span class="navbar_dropdown-group">General</span>
+                  <a href="/family-dentistry" class="navbar_dropdown-link">Family Dentistry</a>
+                  <a href="/preventative-care-dental-check" class="navbar_dropdown-link">Check-ups &amp; Preventive Care</a>
+                  <a href="/emergencies" class="navbar_dropdown-link">Emergency Dentistry</a>
+                  <a href="/gum-care" class="navbar_dropdown-link">Gum Care</a>
+                  <a href="/root-canal-therapy" class="navbar_dropdown-link">Root Canal Therapy</a>
+                  <a href="/laser-treatment" class="navbar_dropdown-link">Laser Treatment</a>
+                </div>
+                <div class="navbar_dropdown-col">
+                  <span class="navbar_dropdown-group">Restorative</span>
+                  <a href="/restorative-treatment" class="navbar_dropdown-link">Restorative Dentistry</a>
+                  <a href="/dental-crowns-bridges" class="navbar_dropdown-link">Dental Crowns &amp; Bridges</a>
+                  <a href="/dentures" class="navbar_dropdown-link">Dentures</a>
+                  <a href="/prosthetics-and-appliances" class="navbar_dropdown-link">Dental Appliances &amp; Guards</a>
+                  <span class="navbar_dropdown-group">Cosmetic</span>
+                  <a href="/teeth-whitening" class="navbar_dropdown-link">Teeth Whitening</a>
+                </div>
+                <a href="/services" class="navbar_dropdown-link is-all">View all services <svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
             <a href="/new-patients" class="navbar_link">New Patients</a>
@@ -124,7 +137,7 @@
           </nav>
           <div class="navbar_menu-buttons">
             <a class="button" href="/contact#contact-form">Request an Appointment</a>
-            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall"><use href="#i-menu"/></svg></button>
+            <button type="button" class="navbar_menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-menu"/></svg></button>
           </div>
         </div>
       </div>
@@ -132,23 +145,23 @@
     <nav class="navbar_drawer" id="drawer" aria-label="Mobile">
       <a href="/" class="navbar_drawer-link">Home</a>
       <details>
-        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">About <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
           <a href="/about">About the practice</a><a href="/our-team">Our Team</a><a href="/hours">Hours &amp; Location</a><a href="/canadiandentalcareplan">CDCP &amp; Insurance</a>
         </div>
       </details>
       <details>
-        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall"><use href="#i-chevron"/></svg></summary>
+        <summary class="navbar_drawer-link">Services <svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
         <div class="navbar_drawer-sub">
-          <a href="/dental-implants">Dental Implants</a><span>Same-Day CEREC Crowns</span><span>Family Dentistry</span><span>Check-ups &amp; Preventive Care</span><span>Restorative Treatment</span><span>Prosthetics &amp; Appliances</span><span>Teeth Whitening</span><span>Emergencies</span>
+          <a href="/dental-implants">Dental Implants</a><a href="/same-day-crowns">Same-Day CEREC Crowns</a><a href="/family-dentistry">Family Dentistry</a><a href="/preventative-care-dental-check">Check-ups &amp; Preventive Care</a><a href="/emergencies">Emergency Dentistry</a><a href="/gum-care">Gum Care</a><a href="/root-canal-therapy">Root Canal Therapy</a><a href="/laser-treatment">Laser Treatment</a><a href="/restorative-treatment">Restorative Dentistry</a><a href="/dental-crowns-bridges">Dental Crowns &amp; Bridges</a><a href="/dentures">Dentures</a><a href="/prosthetics-and-appliances">Dental Appliances &amp; Guards</a><a href="/teeth-whitening">Teeth Whitening</a><a href="/services">View all services</a>
         </div>
       </details>
       <a href="/new-patients" class="navbar_drawer-link">New Patients</a>
       <a href="/blog" class="navbar_drawer-link">Blog</a>
       <a href="/contact" class="navbar_drawer-link">Contact</a>
       <div class="navbar_drawer-contact">
-        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+        <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+        <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
         <p class="text-size-small"><a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" class="navbar_drawer-book" target="_blank" rel="noopener">Existing patients only: book an emergency or routine hygiene visit online</a></p>
         <p class="text-size-small text-style-muted">4085 Hamilton Rd, Dorchester, ON · Mon–Thu 8 a.m.–5:30 p.m.</p>
       </div>
@@ -193,8 +206,8 @@
             <div class="post-cta_component">
               <h2 class="heading-style-h4">Questions about your smile?</h2>
               <div class="button-group">
-                <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call 519-268-3351</a>
+                <a class="button is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+                <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
               </div>
             </div>
           </div>
@@ -208,7 +221,7 @@
           <div class="padding-section-medium">
             <div class="section-header_row">
               <h2 class="heading-style-h3">More articles</h2>
-              <a href="/blog" class="button is-secondary is-icon">All articles<svg class="icon-embed-xxsmall"><use href="#i-arrow"/></svg></a>
+              <a href="/blog" class="button is-secondary is-icon">All articles<svg class="icon-embed-xxsmall" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="spacer-medium"></div>
             <div class="blog-list_component is-2col">
@@ -244,8 +257,8 @@
             <p class="footer_cta-note">New patients and all other questions: request an appointment and we’ll call you back. Existing patients can <a href="https://millponddentalcare.myformsathome.com/TrackerCloud/NewBooking/" target="_blank" rel="noopener">book an emergency or routine hygiene visit online</a>.</p>
           </div>
           <div class="button-group">
-            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request an Appointment</a>
-            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>519-268-3351</a>
+            <a class="button is-alternate is-icon" href="/contact#contact-form"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request an Appointment</a>
+            <a href="tel:+15192683351" class="button is-secondary is-alternate is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>519-268-3351</a>
           </div>
         </div>
         <div class="footer_top">
@@ -259,19 +272,25 @@
               <a href="tel:+15192683351" class="footer_link">519-268-3351</a>
               <a href="mailto:reception@mpdental.ca" class="footer_link">reception@mpdental.ca</a>
             </address>
-            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 from 147 Google reviews. Read our reviews on Google">
+            <a href="https://www.google.com/maps?cid=11895227291720441064" class="footer_reviews" target="_blank" rel="noopener" aria-label="Rated 5.0 out of 5 on Google. Read our Google reviews">
               <span class="footer_reviews-g" aria-hidden="true">G</span>
-              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">147 Google reviews</span></span>
+              <span class="footer_reviews-text"><span class="footer_reviews-score"><strong>5.0</strong><span class="footer_reviews-stars" aria-hidden="true">★★★★★</span></span><span class="footer_reviews-count">Read our Google reviews</span></span>
             </a>
             <div class="footer_social">
-              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-facebook"/></svg></a>
-              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/millponddental" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/millponddentalcare" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-instagram"/></svg></a>
             </div>
           </div>
           <div>
             <div class="footer_heading">Services</div>
             <ul class="footer_link-list">
               <li><a href="/dental-implants" class="footer_link">Dental Implants</a></li>
+              <li><a href="/same-day-crowns" class="footer_link">Same-Day CEREC Crowns</a></li>
+              <li><a href="/family-dentistry" class="footer_link">Family Dentistry</a></li>
+              <li><a href="/emergencies" class="footer_link">Emergency Dentistry</a></li>
+              <li><a href="/teeth-whitening" class="footer_link">Teeth Whitening</a></li>
+              <li><a href="/restorative-treatment" class="footer_link">Restorative Dentistry</a></li>
+              <li><a href="/services" class="footer_link">All services</a></li>
             </ul>
           </div>
           <div>
@@ -289,7 +308,7 @@
             <div class="footer_heading">Hours</div>
             <div class="footer_hours">
               <span>Mon–Thu</span><span>8 a.m. – 5:30 p.m.</span>
-              <span>Friday</span><span>Hygiene only, some weeks</span>
+              <span>Friday</span><span>Hygiene only, some weeks (8 a.m. – 1 p.m.)</span>
               <span>Sat–Sun</span><span>Closed</span>
             </div>
           </div>
@@ -304,8 +323,8 @@
 
   <!-- Mobile sticky Request / Call -->
   <div class="mobile-cta_component">
-    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
-    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall"><use href="#i-phone"/></svg>Call</a>
+    <a href="/contact#contact-form" class="button is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-cal"/></svg>Request<span class="mobile-cta_extra">&nbsp;appointment</span></a>
+    <a href="tel:+15192683351" class="button is-secondary is-icon"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
   </div>
 <!-- /shared:footer -->
 
@@ -327,6 +346,6 @@
 <script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-665d12a6-be28-4d23-929b-57d8323ce623"></div>
 
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>
