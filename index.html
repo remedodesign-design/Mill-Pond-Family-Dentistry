@@ -455,24 +455,6 @@
     </section>
 
     <!-- 10 Emergency strip ================================================== -->
-    <section class="section_home-emergency" id="emergency">
-      <div class="padding-global">
-        <div class="container-large">
-          <div class="padding-section-small">
-<!-- shared:emergency (edit partials/emergency.html, then run tools/sync-shared.py) -->
-            <div class="emergency-strip_component" role="region" aria-labelledby="emergency-heading">
-              <div class="emergency-strip_content">
-                <h2 class="emergency-strip_heading" id="emergency-heading">Dental emergency?</h2>
-                <p class="emergency-strip_lead">Toothache, a broken tooth or a knocked-out tooth: call us right away rather than sending a message. After hours, our answering service will tell you what to do next.</p>
-                <p class="emergency-strip_alert">Facial swelling or trouble breathing? Go to the nearest emergency room or call 911.</p>
-              </div>
-              <a href="tel:+15192683351" class="button is-icon emergency-strip_call"><svg class="icon-embed-xsmall" aria-hidden="true"><use href="#i-phone"/></svg>Call 519-268-3351</a>
-            </div>
-<!-- /shared:emergency -->
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- 11 Hours & location ================================================= -->
 <!-- shared:location (edit partials/location.html, then run tools/sync-shared.py) -->
@@ -543,15 +525,10 @@
                   <p class="contact-form_required-note text-size-small text-style-muted"><span class="form_required" aria-hidden="true">*</span> Required field</p>
                   <div class="contact-form_summary form_message-error" data-form-errors role="alert" tabindex="-1" hidden></div>
                   <div class="form_grid">
-                    <div class="form_field-wrapper">
-                      <label class="form_field-label" for="c-first">First name <span class="form_required" aria-hidden="true">*</span></label>
-                      <input class="form_input" id="c-first" name="first" autocomplete="given-name" required aria-describedby="c-first-error">
-                      <span class="contact-form_error" id="c-first-error" data-error-for="c-first" hidden></span>
-                    </div>
-                    <div class="form_field-wrapper">
-                      <label class="form_field-label" for="c-last">Last name <span class="form_required" aria-hidden="true">*</span></label>
-                      <input class="form_input" id="c-last" name="last" autocomplete="family-name" required aria-describedby="c-last-error">
-                      <span class="contact-form_error" id="c-last-error" data-error-for="c-last" hidden></span>
+                    <div class="form_field-wrapper is-full">
+                      <label class="form_field-label" for="c-name">Name <span class="form_required" aria-hidden="true">*</span></label>
+                      <input class="form_input" id="c-name" name="name" autocomplete="name" required aria-describedby="c-name-error">
+                      <span class="contact-form_error" id="c-name-error" data-error-for="c-name" hidden></span>
                     </div>
                     <div class="form_field-wrapper">
                       <label class="form_field-label" for="c-email">Email</label>
@@ -562,19 +539,6 @@
                       <label class="form_field-label" for="c-phone">Phone <span class="form_required" aria-hidden="true">*</span></label>
                       <input class="form_input" id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9()+.\- ]{10,}" aria-describedby="c-phone-error">
                       <span class="contact-form_error" id="c-phone-error" data-error-for="c-phone" hidden></span>
-                    </div>
-                    <div class="form_field-wrapper is-full">
-                      <label class="form_field-label" for="c-reason">How can we help? <span class="form_required" aria-hidden="true">*</span></label>
-                      <select class="form_input is-select-input" id="c-reason" name="reason" required aria-describedby="c-reason-error">
-                        <option value="" selected disabled>Choose one</option>
-                        <option value="new-patient">Book a first visit (new patient)</option>
-                        <option value="existing-patient">Book a visit (existing patient)</option>
-                        <option value="emergency">Toothache or dental emergency</option>
-                        <option value="question">Ask a question</option>
-                        <option value="other">Something else</option>
-                      </select>
-                      <span class="contact-form_error" id="c-reason-error" data-error-for="c-reason" hidden></span>
-                      <p class="form_help-text" data-emergency-note hidden>For a toothache or other emergency, please call us at <a href="tel:+15192683351">519-268-3351</a> so we can see you as soon as possible.</p>
                     </div>
                     <div class="form_field-wrapper is-full">
                       <label class="form_field-label" for="c-msg">Message</label>

@@ -13,8 +13,12 @@ MAP = {"family": "family-dentistry", "preventive": "preventative-care-dental-che
        "crowns": "dental-crowns-bridges", "dentures": "dentures", "appliances": "prosthetics-and-appliances", "whitening": "teeth-whitening",
        "about": "about", "newpatients": "new-patients", "cdcp": "canadiandentalcareplan"}
 # Left out on purpose (user decisions, 8 Dec 2026): "Gum Specialist" wording, and bios of staff who have left.
-SKIP_TEXT = {"gum": ["Gum Specialist"]}
+SKIP_TEXT = {"gum": ["Gum Specialist"],
+             # Feedback QC, 12 Dec 2026: no cosmetic work besides whitening (client PDF, P2)
+             "newpatients": ["dentures, and veneers"]}
 DEPARTED = ["Aya Al Rafea", "Cali VanBommel", "James Stemp", "Sophie Zegers"]
+# Feedback QC, 12 Dec 2026: these draft bios are replaced on /about by the client's own bios (Team Bios.doc)
+SUPERSEDED = ["Steven MacHardy", "Heather Brulotte", "Myranda Deml", "Cynthia Lope", "Jessica Wilton"]
 
 
 def norm(s):
@@ -51,7 +55,7 @@ for doc, page in MAP.items():
             if s.startswith("#"):
                 skipping = False
             elif re.match(r"\*\*[^*]+\*\*$", s):
-                skipping = any(n in s for n in DEPARTED)
+                skipping = any(n in s for n in DEPARTED + SUPERSEDED)
             if skipping:
                 continue
         if any(k in s for k in SKIP_TEXT.get(doc, [])):
